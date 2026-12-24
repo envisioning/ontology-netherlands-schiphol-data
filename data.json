@@ -102,7 +102,7 @@
     "language": "nl",
     "updated_at": "2026-12-24T09:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>@media(prefers-reduced-motion:no-preference){svg[data-forma] > g{animation:spawn .56s cubic-bezier(.36,.05,.16,1) both}}@keyframes spawn{from{clip-path:circle(0% at 50% 50%)}to{clip-path:circle(125% at 50% 50%)}}</style><g style=\"animation-delay:0ms\"><path d=\"M4 0H8v1H4Z\"/></g><g style=\"animation-delay:45ms\"><path d=\"M2 1H4v1H2ZM8 1H10v1H8Z\"/></g><g style=\"animation-delay:90ms\"><path d=\"M1 2H2v1H1ZM10 2H11v1H10Z\"/></g><g style=\"animation-delay:135ms\"><path d=\"M1 3H2v1H1Z\"/></g><g style=\"animation-delay:180ms\"><path d=\"M0 4H1v1H0ZM11 4H12v1H11Z\"/></g><g style=\"animation-delay:225ms\"><path d=\"M0 5H1v1H0ZM11 5H12v1H11Z\"/></g><g style=\"animation-delay:270ms\"><path d=\"M0 6H1v1H0ZM11 6H12v1H11Z\"/></g><g style=\"animation-delay:315ms\"><path d=\"M0 7H1v1H0ZM11 7H12v1H11Z\"/></g><g style=\"animation-delay:360ms\"><path d=\"M1 8H2v1H1Z\"/></g><g style=\"animation-delay:405ms\"><path d=\"M1 9H2v1H1ZM10 9H11v1H10Z\"/></g><g style=\"animation-delay:450ms\"><path d=\"M2 10H3v1H2ZM9 10H10v1H9Z\"/></g><g style=\"animation-delay:495ms\"><path d=\"M4 11H8v1H4Z\"/></g></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"0\" cy=\"10\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"0 10\" style=\"--x:7.142857142857143%;--y:78.57142857142857%;animation-delay:0ms\" d=\"M0 9H9V10.5H0Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"0\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"0 7\" style=\"--x:7.142857142857143%;--y:57.142857142857146%;animation-delay:85ms\" d=\"M0 6.5H5V8H0Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"6 7\" style=\"--x:50%;--y:57.142857142857146%;animation-delay:170ms\" d=\"M5.5 6.4L7 6.1V7.8L5.5 8Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"8\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:255ms\"/><path data-seed=\"8 7\" style=\"--x:64.28571428571429%;--y:57.142857142857146%;animation-delay:255ms\" d=\"M7.5 5.85L8.75 5.2V7.5L7.5 7.7Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"9.75\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:340ms\"/><path data-seed=\"9.75 7\" style=\"--x:76.78571428571429%;--y:57.142857142857146%;animation-delay:340ms\" d=\"M9.25 4.85L10.25 3.8V7L9.25 7.3Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"11.5\" cy=\"6\" r=\".32\" opacity=\"0\" style=\"animation-delay:425ms\"/><path data-seed=\"11.5 6\" style=\"--x:89.28571428571429%;--y:50%;animation-delay:425ms\" d=\"M11 3L12 1.5V6.25L11 6.7Z\"/></g></svg>",
   "translations": {
     "nl": {
       "Schiphol owns and runs the national airport of the Netherlands and has a share in the regional ones. This map links outside changes to the parts of the airport they touch, and to the trends its own plan to 2035 counts on. It is an independent map from public pages. Schiphol did not make it or check it.": "Schiphol is eigenaar en exploitant van de nationale luchthaven van Nederland en heeft een belang in de regionale luchthavens. Deze kaart verbindt veranderingen van buiten met de onderdelen van de luchthaven die ze raken. Ze verbindt die ook met de trends waarop het eigen plan tot 2035 rekent. Het is een onafhankelijke kaart op basis van openbare pagina's. Schiphol heeft de kaart niet gemaakt of gecontroleerd.",
@@ -5412,7 +5412,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-24T10:46:51.689Z",
+  "built_at": "2026-12-24T16:46:38.127Z",
   "implications": [
     {
       "id": "imp-aircraft-shortage-tr-larger",
@@ -6871,7 +6871,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-schiphol",
-    "checked_at": "2026-12-24T10:46:51.670Z",
+    "checked_at": "2026-12-24T16:46:38.115Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -8756,395 +8756,6 @@
         }
       ]
     },
-    "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
-      "level": 8,
-      "explainer": "airline-disruption-recovery-ai",
-      "explainer_text": {
-        "headline": "AI tests many recovery plans at once, within limits such as crew duty times and airport availability.",
-        "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
-      },
-      "description": [
-        "Airline disruption recovery AI addresses the complex challenge of managing irregular operations (IRROPS) in commercial aviation. When flights are disrupted by weather, mechanical issues, or other factors, AI systems use advanced optimization and machine learning to coordinate aircraft repositioning, crew reassignments, and passenger rebookings. These systems navigate regulatory constraints like crew duty times and airport availability, processing vast operational data to generate recovery scenarios rapidly.",
-        "The aviation industry incurs significant financial losses annually due to IRROPS. Traditional manual recovery processes are often suboptimal due to time pressure and cognitive load. AI optimization engines evaluate numerous recovery paths simultaneously, minimizing total disruption by considering factors such as positioning costs, crew legality, and passenger itinerary value. Early deployments show AI-assisted recovery can reduce disruption duration by identifying feasible solutions in seconds.",
-        "Major carriers are integrating AI-powered IRROPS tools as decision-support systems, combining algorithmic speed with human oversight. These systems are increasingly incorporating predictive capabilities to anticipate disruptions proactively. As airline networks grow, efficient disruption recovery becomes a competitive differentiator, aligning with industry trends toward data-driven operations."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1984-02",
-          "event": "Teodorović and Guberinić published an optimal dispatching strategy for an airline network after a schedule perturbation. It formulates aircraft-only disruption recovery.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ideas.repec.org/a/eee/ejores/v15y1984i2p178-182.html",
-            "title": "Optimal dispatching strategy on an airline network after a schedule perturbation"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1990-08",
-          "event": "Teodorović and Stojković published a heuristic that rebuilds the daily airline schedule when aircraft leave service. It minimizes cancelled flights, then total passenger delay. The authors tested it on numerical examples.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://iaorifors.com/paper/3652",
-            "title": "Model for operational daily airline scheduling"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1992-08",
-          "event": "United Airlines put its System Operations Advisor into live use in its operations control center in August 1992. It supports flight delay and cancellation decisions and aircraft swaps using network models. It saved over 27,000 delay minutes from October 1993 to March 1994.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ideas.repec.org/a/inm/orinte/v26y1996i2p50-58.html",
-            "title": "System Operations Advisor: A Real-Time Decision Support System for Managing Airline Operations at United Airlines"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-06",
-          "event": "Continental Airlines used CrewSolver, an optimization crew-recovery system that CALEB Technologies built, in live operations. It handled the June 2001 Houston flood and later the 11 September 2001 attacks. CALEB's patent was filed in July 1999 (US6408276).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.eurekalert.org/news-releases/485209",
-            "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
-          }
-        }
-      ]
-    },
-    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
-      "level": 8,
-      "explainer": "robotic-electronic-skins-e-skins",
-      "explainer_text": {
-        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
-        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
-      },
-      "description": [
-        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
-        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
-        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1989",
-          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19890016073",
-            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-06",
-          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
-            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-10",
-          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
-            "title": "New Collaborative Robot APAS assistant from BOSCH"
-          }
-        }
-      ]
-    },
-    "tech:airport-robotics-turnaround-automation-d88dc07d-34cc-4aac-b07b-1b28c413fa33": {
-      "level": 6,
-      "explainer": "airport-robotics-turnaround-automation",
-      "explainer_text": {
-        "headline": "Robots can inspect, clean and load one aircraft at the same time.",
-        "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
-      },
-      "description": [
-        "Airport turnaround operations, the critical process of servicing an aircraft between flights, are traditionally labor-intensive and time-sensitive. Manual tasks like baggage loading, cabin cleaning, and aircraft inspection are prone to delays and safety risks. Robotics and automation, including autonomous mobile robots, robotic arms, and inspection drones, are being introduced to enhance efficiency and safety. These systems utilize computer vision and machine learning to perform tasks with greater consistency and speed.",
-        "The economic pressure to minimize aircraft ground time is a key driver for automation. Faster turnarounds directly impact airline profitability by reducing lost revenue and cascading delays. Robotics enable parallel task execution, such as simultaneous cabin cleaning and cargo loading, compressing turnaround windows. Automation also addresses labor shortages in ground handling by taking over strenuous tasks, allowing human staff to focus on supervision and complex problem-solving, thereby improving safety and job satisfaction.",
-        "Early deployments are evident in major airports with autonomous cleaning machines and semi-automated baggage systems. Pilots of robotic tugs for precise aircraft positioning and experiments with automated cargo handling are underway. The trend points towards integrated ground support systems that communicate autonomously, optimizing operations and increasing gate utilization. This shift represents a move towards data-driven, unified airport management, essential for handling growing passenger volumes."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1985-03-29",
-          "event": "Sumitomo Heavy Industries filed the priority application for an aircraft washing apparatus with motorised washing carriages that follow the aircraft contour and operate fully automatically under computer control (US4668301, published 1987).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4668301A/en",
-            "title": "US4668301A - Method of and apparatus for washing aircraft"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1994-03",
-          "event": "Siegel (Carnegie Mellon) reported the ANDI mobile robot, designed and built to deploy eddy-current probes for aircraft inspection, and its performance testing.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19940026067",
-            "title": "Automation for nondestructive inspection of aircraft"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1994-06",
-          "event": "Carnegie Mellon built the ANDI prototype for aircraft skin inspection (surface-walking robot with eddy-current sensor and controlling PC) and tested it in the lab on a simulated aircraft panel.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rosap.ntl.bts.gov/view/dot/93481",
-            "title": "Development of an Automated Nondestructive Inspection (ANDI) System for Commercial Aircraft: Phase I"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2004",
-          "event": "Grenzebach Onero installed a robotic baggage loading system at Zurich Airport for a 12-month field trial; the test showed better load efficiency, less bag damage and fewer misloads.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.airport-technology.com/projects/zurich/",
-            "title": "Zurich International Airport (ZRH/LSZH) - Airport Technology"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011-03",
-          "event": "IAI, TLD, Airbus and Lufthansa LEOS ran final TaxiBot prototype test runs at Frankfurt, towing a Boeing 747 at nearly 30 km/h.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.aviationpros.com/home/news/10371498/taxibot-completes-test-runs-in-frankfurt",
-            "title": "TaxiBot completes test runs in Frankfurt"
-          }
-        }
-      ]
-    },
-    "tech:evtol-aircraft-f421f293-847f-48fa-9718-be0ce9f78189": {
-      "level": 7,
-      "explainer": "evtol-aircraft",
-      "explainer_text": {
-        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
-        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
-      },
-      "description": [
-        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
-        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
-        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2008-07",
-          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20080021214",
-            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-09-13",
-          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20110011311",
-            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2011-06",
-          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
-            "title": "AgustaWestland Unveils Revolutionary Project Zero"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011-10",
-          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
-            "title": "Manned first flight writes aviation history"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-07-14",
-          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
-          "confidence": "low",
-          "source": {
-            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
-            "title": "EHang Holds AAV Sightseeing Flight Trial"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Flying Taxis",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
-        },
-        {
-          "year": 2020,
-          "statement": "The first flying taxi stations are opening in 2020.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
-        },
-        {
-          "year": 2021,
-          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
-        },
-        {
-          "year": 2022,
-          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
-        },
-        {
-          "year": 2023,
-          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
-        },
-        {
-          "year": 2024,
-          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
-        },
-        {
-          "year": 2025,
-          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
-        }
-      ]
-    },
-    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
-      "level": 8,
-      "explainer": "active-industrial-exoskeletons",
-      "explainer_text": {
-        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
-        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
-      },
-      "description": [
-        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
-        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
-        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hardiman",
-            "title": "Hardiman"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1989",
-          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19900019738",
-            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2010-01-28",
-          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
-          "confidence": "low",
-          "source": {
-            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
-            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2014-08",
-          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
-            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-09-30",
-          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cyberdyne.jp/en/?p=22600",
-            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
-        },
-        {
-          "year": 2024,
-          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
-          "verdict": null,
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
-        }
-      ]
-    },
     "tech:autonomous-vehicle-b92ae431-6af3-4884-b6bd-e1725837ad50": {
       "level": 9,
       "explainer": "autonomous-vehicle",
@@ -9342,6 +8953,395 @@
         }
       ]
     },
+    "tech:airport-robotics-turnaround-automation-d88dc07d-34cc-4aac-b07b-1b28c413fa33": {
+      "level": 6,
+      "explainer": "airport-robotics-turnaround-automation",
+      "explainer_text": {
+        "headline": "Robots can inspect, clean and load one aircraft at the same time.",
+        "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
+      },
+      "description": [
+        "Airport turnaround operations, the critical process of servicing an aircraft between flights, are traditionally labor-intensive and time-sensitive. Manual tasks like baggage loading, cabin cleaning, and aircraft inspection are prone to delays and safety risks. Robotics and automation, including autonomous mobile robots, robotic arms, and inspection drones, are being introduced to enhance efficiency and safety. These systems utilize computer vision and machine learning to perform tasks with greater consistency and speed.",
+        "The economic pressure to minimize aircraft ground time is a key driver for automation. Faster turnarounds directly impact airline profitability by reducing lost revenue and cascading delays. Robotics enable parallel task execution, such as simultaneous cabin cleaning and cargo loading, compressing turnaround windows. Automation also addresses labor shortages in ground handling by taking over strenuous tasks, allowing human staff to focus on supervision and complex problem-solving, thereby improving safety and job satisfaction.",
+        "Early deployments are evident in major airports with autonomous cleaning machines and semi-automated baggage systems. Pilots of robotic tugs for precise aircraft positioning and experiments with automated cargo handling are underway. The trend points towards integrated ground support systems that communicate autonomously, optimizing operations and increasing gate utilization. This shift represents a move towards data-driven, unified airport management, essential for handling growing passenger volumes."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1985-03-29",
+          "event": "Sumitomo Heavy Industries filed the priority application for an aircraft washing apparatus with motorised washing carriages that follow the aircraft contour and operate fully automatically under computer control (US4668301, published 1987).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4668301A/en",
+            "title": "US4668301A - Method of and apparatus for washing aircraft"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1994-03",
+          "event": "Siegel (Carnegie Mellon) reported the ANDI mobile robot, designed and built to deploy eddy-current probes for aircraft inspection, and its performance testing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19940026067",
+            "title": "Automation for nondestructive inspection of aircraft"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1994-06",
+          "event": "Carnegie Mellon built the ANDI prototype for aircraft skin inspection (surface-walking robot with eddy-current sensor and controlling PC) and tested it in the lab on a simulated aircraft panel.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/93481",
+            "title": "Development of an Automated Nondestructive Inspection (ANDI) System for Commercial Aircraft: Phase I"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2004",
+          "event": "Grenzebach Onero installed a robotic baggage loading system at Zurich Airport for a 12-month field trial; the test showed better load efficiency, less bag damage and fewer misloads.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.airport-technology.com/projects/zurich/",
+            "title": "Zurich International Airport (ZRH/LSZH) - Airport Technology"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-03",
+          "event": "IAI, TLD, Airbus and Lufthansa LEOS ran final TaxiBot prototype test runs at Frankfurt, towing a Boeing 747 at nearly 30 km/h.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10371498/taxibot-completes-test-runs-in-frankfurt",
+            "title": "TaxiBot completes test runs in Frankfurt"
+          }
+        }
+      ]
+    },
+    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
+      "level": 8,
+      "explainer": "active-industrial-exoskeletons",
+      "explainer_text": {
+        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
+        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
+      },
+      "description": [
+        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
+        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
+        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1969",
+          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hardiman",
+            "title": "Hardiman"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1989",
+          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19900019738",
+            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2010-01-28",
+          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
+          "confidence": "low",
+          "source": {
+            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
+            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2014-08",
+          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
+            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-09-30",
+          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cyberdyne.jp/en/?p=22600",
+            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Superhuman Abilities",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
+        },
+        {
+          "year": 2024,
+          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
+          "verdict": null,
+          "about": {
+            "title": "Superhuman Abilities",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
+        }
+      ]
+    },
+    "tech:evtol-aircraft-f421f293-847f-48fa-9718-be0ce9f78189": {
+      "level": 7,
+      "explainer": "evtol-aircraft",
+      "explainer_text": {
+        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
+        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
+      },
+      "description": [
+        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
+        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
+        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2008-07",
+          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20080021214",
+            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-09-13",
+          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20110011311",
+            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2011-06",
+          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
+            "title": "AgustaWestland Unveils Revolutionary Project Zero"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-10",
+          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
+            "title": "Manned first flight writes aviation history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-07-14",
+          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
+          "confidence": "low",
+          "source": {
+            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
+            "title": "EHang Holds AAV Sightseeing Flight Trial"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Flying Taxis",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
+        },
+        {
+          "year": 2020,
+          "statement": "The first flying taxi stations are opening in 2020.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
+        },
+        {
+          "year": 2021,
+          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
+        },
+        {
+          "year": 2022,
+          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
+        },
+        {
+          "year": 2023,
+          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
+        },
+        {
+          "year": 2024,
+          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
+        },
+        {
+          "year": 2025,
+          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
+        }
+      ]
+    },
+    "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
+      "level": 8,
+      "explainer": "airline-disruption-recovery-ai",
+      "explainer_text": {
+        "headline": "AI tests many recovery plans at once, within limits such as crew duty times and airport availability.",
+        "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
+      },
+      "description": [
+        "Airline disruption recovery AI addresses the complex challenge of managing irregular operations (IRROPS) in commercial aviation. When flights are disrupted by weather, mechanical issues, or other factors, AI systems use advanced optimization and machine learning to coordinate aircraft repositioning, crew reassignments, and passenger rebookings. These systems navigate regulatory constraints like crew duty times and airport availability, processing vast operational data to generate recovery scenarios rapidly.",
+        "The aviation industry incurs significant financial losses annually due to IRROPS. Traditional manual recovery processes are often suboptimal due to time pressure and cognitive load. AI optimization engines evaluate numerous recovery paths simultaneously, minimizing total disruption by considering factors such as positioning costs, crew legality, and passenger itinerary value. Early deployments show AI-assisted recovery can reduce disruption duration by identifying feasible solutions in seconds.",
+        "Major carriers are integrating AI-powered IRROPS tools as decision-support systems, combining algorithmic speed with human oversight. These systems are increasingly incorporating predictive capabilities to anticipate disruptions proactively. As airline networks grow, efficient disruption recovery becomes a competitive differentiator, aligning with industry trends toward data-driven operations."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1984-02",
+          "event": "Teodorović and Guberinić published an optimal dispatching strategy for an airline network after a schedule perturbation. It formulates aircraft-only disruption recovery.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/eee/ejores/v15y1984i2p178-182.html",
+            "title": "Optimal dispatching strategy on an airline network after a schedule perturbation"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1990-08",
+          "event": "Teodorović and Stojković published a heuristic that rebuilds the daily airline schedule when aircraft leave service. It minimizes cancelled flights, then total passenger delay. The authors tested it on numerical examples.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iaorifors.com/paper/3652",
+            "title": "Model for operational daily airline scheduling"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1992-08",
+          "event": "United Airlines put its System Operations Advisor into live use in its operations control center in August 1992. It supports flight delay and cancellation decisions and aircraft swaps using network models. It saved over 27,000 delay minutes from October 1993 to March 1994.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/inm/orinte/v26y1996i2p50-58.html",
+            "title": "System Operations Advisor: A Real-Time Decision Support System for Managing Airline Operations at United Airlines"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-06",
+          "event": "Continental Airlines used CrewSolver, an optimization crew-recovery system that CALEB Technologies built, in live operations. It handled the June 2001 Houston flood and later the 11 September 2001 attacks. CALEB's patent was filed in July 1999 (US6408276).",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.eurekalert.org/news-releases/485209",
+            "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
+          }
+        }
+      ]
+    },
+    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
+      "level": 8,
+      "explainer": "robotic-electronic-skins-e-skins",
+      "explainer_text": {
+        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
+        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
+      },
+      "description": [
+        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
+        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
+        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19890016073",
+            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-06",
+          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
+            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-10",
+          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
+            "title": "New Collaborative Robot APAS assistant from BOSCH"
+          }
+        }
+      ]
+    },
     "tech:evtol-aircraft-flying-cars-6bb9110e-321e-4c90-85cc-d9bad677a284": {
       "level": 7,
       "explainer": "evtol-aircraft",
@@ -9479,83 +9479,6 @@
         }
       ]
     },
-    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
-      "level": 6,
-      "explainer": "humanoid-robots",
-      "explainer_text": {
-        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
-        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
-      },
-      "description": [
-        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
-        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
-        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1968-01",
-          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
-            "title": "Zero moment point"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
-            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1993",
-          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
-          "confidence": "low",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996-12",
-          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
-        },
-        {
-          "year": 2025,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
-        }
-      ]
-    },
     "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00": {
       "level": 7,
       "explainer": "quantum-compass",
@@ -9638,6 +9561,83 @@
             "url": "https://www.defenceconnect.com.au/joint-capabilities/16441-q-ctrl-delivers-breakthrough-quantum-navigation-trial-with-royal-australian-navy",
             "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
           }
+        }
+      ]
+    },
+    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
+      "level": 6,
+      "explainer": "humanoid-robots",
+      "explainer_text": {
+        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
+        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
+      },
+      "description": [
+        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
+        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
+        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1968-01",
+          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
+            "title": "Zero moment point"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1969",
+          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
+            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1993",
+          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
+          "confidence": "low",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996-12",
+          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
+        },
+        {
+          "year": 2025,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
         }
       ]
     }
