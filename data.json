@@ -102,7 +102,7 @@
     "language": "nl",
     "updated_at": "2026-12-24T09:00:00Z"
   },
-  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"16 16 393 393\"><path fill=\"#ff7700\" d=\"M386.3,139.2c-9.5-22.4-23.1-42.6-40.4-59.9s-37.5-30.9-59.9-40.4c-23.2-9.8-47.9-14.8-73.4-14.8s-50.1,5-73.4,14.8c-22.4,9.5-42.6,23.1-59.9,40.4-17.3,17.3-30.9,37.5-40.4,59.9-9.8,23.2-14.8,47.9-14.8,73.4s5,50.1,14.8,73.4c9.5,22.5,23.1,42.6,40.4,59.9,17.3,17.3,37.5,30.9,59.9,40.4,23.2,9.8,47.9,14.8,73.4,14.8s50.1-5,73.4-14.8c22.5-9.5,42.6-23.1,59.9-40.4,17.3-17.3,30.9-37.5,40.4-59.9,9.8-23.2,14.8-47.9,14.8-73.4s-5-50.1-14.8-73.4ZM212.6,389.8c-97.8,0-177.2-79.3-177.2-177.2S114.7,35.4,212.6,35.4s177.2,79.3,177.2,177.2-79.3,177.2-177.2,177.2h0Z\"/></svg>",
+  "symbol": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"-1 -1 14 14\" fill=\"#ffffff\" data-forma=\"1\"><style>\n    @media(prefers-reduced-motion:no-preference){\n      svg[data-forma] > g > path{animation:spawn .64s cubic-bezier(.36,.05,.16,1) both}\n      svg[data-forma] > g > circle{animation:seed .74s ease both}\n      \n    }\n    @keyframes spawn{0%,12%{clip-path:circle(0% at var(--x) var(--y))}100%{clip-path:circle(125% at var(--x) var(--y))}}\n    @keyframes seed{0%,85%,100%{opacity:0}12%,45%{opacity:1}}\n    \n  </style><g transform=\"rotate(0 6 6)\"><circle cx=\"0\" cy=\"10\" r=\".32\" opacity=\"0\" style=\"animation-delay:0ms\"/><path data-seed=\"0 10\" style=\"--x:7.142857142857143%;--y:78.57142857142857%;animation-delay:0ms\" d=\"M0 9H9V10.5H0Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"0\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:85ms\"/><path data-seed=\"0 7\" style=\"--x:7.142857142857143%;--y:57.142857142857146%;animation-delay:85ms\" d=\"M0 6.5H5V8H0Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"6\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:170ms\"/><path data-seed=\"6 7\" style=\"--x:50%;--y:57.142857142857146%;animation-delay:170ms\" d=\"M5.5 6.4L7 6.1V7.8L5.5 8Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"8\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:255ms\"/><path data-seed=\"8 7\" style=\"--x:64.28571428571429%;--y:57.142857142857146%;animation-delay:255ms\" d=\"M7.5 5.85L8.75 5.2V7.5L7.5 7.7Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"9.75\" cy=\"7\" r=\".32\" opacity=\"0\" style=\"animation-delay:340ms\"/><path data-seed=\"9.75 7\" style=\"--x:76.78571428571429%;--y:57.142857142857146%;animation-delay:340ms\" d=\"M9.25 4.85L10.25 3.8V7L9.25 7.3Z\"/></g><g transform=\"rotate(0 6 6)\"><circle cx=\"11.5\" cy=\"6\" r=\".32\" opacity=\"0\" style=\"animation-delay:425ms\"/><path data-seed=\"11.5 6\" style=\"--x:89.28571428571429%;--y:50%;animation-delay:425ms\" d=\"M11 3L12 1.5V6.25L11 6.7Z\"/></g></svg>",
   "translations": {
     "nl": {
       "Schiphol owns and runs the national airport of the Netherlands and has a share in the regional ones. This map links outside changes to the parts of the airport they touch, and to the trends its own plan to 2035 counts on. It is an independent map from public pages. Schiphol did not make it or check it.": "Schiphol is eigenaar en exploitant van de nationale luchthaven van Nederland en heeft een belang in de regionale luchthavens. Deze kaart verbindt veranderingen van buiten met de onderdelen van de luchthaven die ze raken. Ze verbindt die ook met de trends waarop het eigen plan tot 2035 rekent. Het is een onafhankelijke kaart op basis van openbare pagina's. Schiphol heeft de kaart niet gemaakt of gecontroleerd.",
@@ -7078,6 +7078,150 @@
         }
       ]
     },
+    "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
+      "level": 8,
+      "explainer": "digital-curb-management",
+      "explainer_text": {
+        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
+        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
+      },
+      "description": [
+        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
+        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
+        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "2012-09-21",
+          "event": "PARC filed a patent for just-in-time loading zone parking: a delivery driver books a curb space ahead of arrival, an occupancy sensor checks the space, and the space returns to short-term parking after the delivery.",
+          "confidence": "high",
+          "source": {
+            "url": "https://patents.google.com/patent/US9213957",
+            "title": "US9213957B2 - Computer-implemented system and method for providing just-in-time loading zone parking"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2019-08",
+          "event": "DDOT ran a three-month curbFlow pilot in Washington, DC. Nine commercial loading zones replaced curb parking, and drivers reserved loading time online, on demand or in advance. DDOT reported a 64% drop in double parking.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.smartcitiesdive.com/news/curbflow-pilot-reduced-double-parking-in-dc-by-64/567268/",
+            "title": "curbFlow pilot reduced double parking in DC by 64%"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2024-04-06",
+          "event": "Populus won a Sourcewell cooperative Curb Management Contract, so agencies can buy its Curb Manager platform. The platform digitizes curb regulations, offers APIs to monitor curb activity, and provides analytics for dynamic management and digital permits.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.parking-mobility.org/news/populus-awarded-contract-through-sourcewell-to-support-smart-grant-recipients",
+            "title": "Populus Awarded Parking and Curbside Management Contract through Sourcewell to Support SMART Grant Recipients"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "U.S. cities are embracing “curb management” tech as e-commerce, food delivery, and rideshare services crowd building-front spaces.",
+          "verdict": "faded",
+          "about": {
+            "title": "Pricing the Curb",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
+        }
+      ]
+    },
+    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
+      "level": 8,
+      "explainer": "digital-twin-cities-regions",
+      "explainer_text": {
+        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
+        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+      },
+      "description": [
+        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
+        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
+        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991",
+          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Digital_twin",
+            "title": "Digital twin"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2013-12",
+          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
+            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-03",
+          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
+            "title": "5 things to know about Virtual Singapore"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2021-01",
+          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
+          "confidence": "low",
+          "source": {
+            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
+            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
+        },
+        {
+          "year": 2025,
+          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
+          "verdict": null,
+          "about": {
+            "title": "Digital Twin Predictive Planning",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
+        }
+      ]
+    },
     "tech:post-quantum-cryptography-41018b06-963b-47f8-98a6-10cae2661d6f": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
@@ -7814,6 +7958,71 @@
         }
       ]
     },
+    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
+      "level": 9,
+      "explainer": "biometric-e-gates",
+      "explainer_text": {
+        "headline": "The gate stays locked until a live face matches the one on record.",
+        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
+      },
+      "description": [
+        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
+        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
+        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1963-01-30",
+          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
+            "title": "A Facial Recognition Project Report"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1966",
+          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.historyofinformation.com/detail.php?id=2126",
+            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1993-05",
+          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
+            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2004-06",
+          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
+            "title": "Iris scanning for air travellers"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2023-03",
+          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
+            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
+          }
+        }
+      ]
+    },
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
@@ -7866,6 +8075,73 @@
             "url": "https://www.bankinfosecurity.com/claroty-nozomi-armis-top-cyber-physical-security-rankings-a-27632",
             "title": "Claroty, Nozomi, Armis Top Cyber-Physical Security Rankings"
           }
+        }
+      ]
+    },
+    "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
+      "level": 7,
+      "explainer": "digital-twin-mobility",
+      "explainer_text": {
+        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
+        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
+      },
+      "description": [
+        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
+        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
+        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1991-10",
+          "event": "Gelernter's book Mirror Worlds describes a constantly updated software model of a real institution such as a city, fed by live data streams. This is the first formulation of the digital-twin idea for cities.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
+            "title": "Mirror Worlds (Kirkus review)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2017-05",
+          "event": "EU Opticities pilot in Lyon: Aimsun Online simulates about 1,400 km of roads on live field data and predicts the next hour. The pilot tests its integration into the city traffic control system. The article is dated 2017-05-26, and the trial was running by then.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.transportxtra.com/publications/transit/news/53572/real-time-traffic-management-for-grand-lyon",
+            "title": "Real-time traffic management for Grand Lyon"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2021",
+          "event": "City of Wiesbaden DIGI-V: Aimsun Live traffic forecasting with Siemens Sitraffic Concert, used by traffic control room operators to compare response plans. Project started 2019 and deployed 2021, now under a maintenance contract.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.aimsun.com/uncategorized/wiesbaden-digi-v/",
+            "title": "Wiesbaden: DIGI-V"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
+          "verdict": "faded",
+          "about": {
+            "title": "City-Scale Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
+        },
+        {
+          "year": 2024,
+          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
+          "verdict": null,
+          "about": {
+            "title": "Industrial True-to-Reality Simulations and Digital Twins",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
         }
       ]
     },
@@ -8480,93 +8756,6 @@
         }
       ]
     },
-    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
-      "level": 8,
-      "explainer": "active-industrial-exoskeletons",
-      "explainer_text": {
-        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
-        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
-      },
-      "description": [
-        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
-        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
-        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hardiman",
-            "title": "Hardiman"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1989",
-          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19900019738",
-            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2010-01-28",
-          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
-          "confidence": "low",
-          "source": {
-            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
-            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2014-08",
-          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
-            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-09-30",
-          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cyberdyne.jp/en/?p=22600",
-            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
-        },
-        {
-          "year": 2024,
-          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
-          "verdict": null,
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
-        }
-      ]
-    },
     "tech:evtol-aircraft-f421f293-847f-48fa-9718-be0ce9f78189": {
       "level": 7,
       "explainer": "evtol-aircraft",
@@ -8701,6 +8890,51 @@
             "relation": "narrower"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
+        }
+      ]
+    },
+    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
+      "level": 8,
+      "explainer": "robotic-electronic-skins-e-skins",
+      "explainer_text": {
+        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
+        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
+      },
+      "description": [
+        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
+        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
+        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19890016073",
+            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-06",
+          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
+            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-10",
+          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
+            "title": "New Collaborative Robot APAS assistant from BOSCH"
+          }
         }
       ]
     },
@@ -8901,214 +9135,145 @@
         }
       ]
     },
-    "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
-      "level": 7,
-      "explainer": "digital-twin-mobility",
-      "explainer_text": {
-        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
-        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
-      },
-      "description": [
-        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
-        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
-        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1991-10",
-          "event": "Gelernter's book Mirror Worlds describes a constantly updated software model of a real institution such as a city, fed by live data streams. This is the first formulation of the digital-twin idea for cities.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://kirkusreviews.com/book-reviews/david-gelernter/mirror-worlds/print",
-            "title": "Mirror Worlds (Kirkus review)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2017-05",
-          "event": "EU Opticities pilot in Lyon: Aimsun Online simulates about 1,400 km of roads on live field data and predicts the next hour. The pilot tests its integration into the city traffic control system. The article is dated 2017-05-26, and the trial was running by then.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.transportxtra.com/publications/transit/news/53572/real-time-traffic-management-for-grand-lyon",
-            "title": "Real-time traffic management for Grand Lyon"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2021",
-          "event": "City of Wiesbaden DIGI-V: Aimsun Live traffic forecasting with Siemens Sitraffic Concert, used by traffic control room operators to compare response plans. Project started 2019 and deployed 2021, now under a maintenance contract.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.aimsun.com/uncategorized/wiesbaden-digi-v/",
-            "title": "Wiesbaden: DIGI-V"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        }
-      ]
-    },
-    "tech:digital-twin-cities-regions-81e20eb5-9b08-4c77-833f-652eb0642aa9": {
+    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
       "level": 8,
-      "explainer": "digital-twin-cities-regions",
+      "explainer": "active-industrial-exoskeletons",
       "explainer_text": {
-        "headline": "A virtual copy of the city updates from live data, so planners can test a change before building it.",
-        "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
+        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
+        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
       },
       "description": [
-        "Digital Twin Cities & Regions create comprehensive virtual replicas of urban areas, synchronizing with physical counterparts in real-time. This is achieved by integrating data from IoT sensors, traffic cameras, GIS, utilities, and weather stations. Advanced algorithms process this multi-layered data stream, enabling planners to observe patterns, test hypotheses, and predict outcomes with greater accuracy. The core mechanism involves continuous data ingestion and processing to maintain a living model where real-world changes are reflected virtually.",
-        "This capability allows for the simulation of complex urban scenarios before physical implementation. City officials can model the impact of new transportation routes, test emergency response protocols, or evaluate building developments' effects on local environments. This addresses the critical gap in urban planning by enabling \"real-world\" experiments without significant cost or disruption. Digital twins also foster cross-departmental collaboration and support climate resilience planning by modeling long-term environmental effects.",
-        "Early implementations demonstrate tangible benefits, but widespread adoption faces hurdles. Substantial telecommunications bandwidth and edge computing infrastructure are required for real-time responsiveness. As 5G networks expand and edge computing becomes more prevalent, the feasibility of synchronized digital twins improves. The technology is progressing from visualization to predictive platforms using machine learning, aligning with smart city initiatives."
+        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
+        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
+        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
       ],
       "history": [
         {
-          "level": 1,
-          "reached_on": "1991",
-          "event": "David Gelernter's book Mirror Worlds anticipated software replicas of the physical world, the idea behind digital twins.",
-          "confidence": "medium",
+          "level": 3,
+          "reached_on": "1969",
+          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
+          "confidence": "low",
           "source": {
-            "url": "https://en.wikipedia.org/wiki/Digital_twin",
-            "title": "Digital twin"
+            "url": "https://en.wikipedia.org/wiki/Hardiman",
+            "title": "Hardiman"
           }
         },
         {
           "level": 4,
-          "reached_on": "2013-12",
-          "event": "InfraWorld project reports a prototype of a sensor-enabled 3D city model on Geospatial Managed Objects, combining 3D city models with real-time information. The abstract says the project focused on prototyping, not full implementation.",
+          "reached_on": "1989",
+          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
           "confidence": "medium",
           "source": {
-            "url": "https://isprs-annals.copernicus.org/articles/II-2-W1/187/2013/",
-            "title": "Prototyping a Sensor Enabled 3D Citymodel on Geospatial Managed Objects"
+            "url": "https://ntrs.nasa.gov/citations/19900019738",
+            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
           }
         },
         {
           "level": 6,
-          "reached_on": "2017-03",
-          "event": "Virtual Singapore shown with the Yuhua and Teck Ghee estates modelled, on a platform able to connect real-time data (NRF, SLA, GovTech, Dassault Systèmes).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.tech.gov.sg/technews/5-things-to-know-about-virtual-singapore/",
-            "title": "5 things to know about Virtual Singapore"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2021-01",
-          "event": "ABI Research names several suppliers (Dassault Systèmes, Siradel, Cityzenith, Bentley Systems) with city digital twin deployments, and says Dassault made the first urban twin deployments in Singapore about three years earlier.",
+          "reached_on": "2010-01-28",
+          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
           "confidence": "low",
           "source": {
-            "url": "https://abiresearch.com/press/new-urban-use-cases-drive-over-500-cities-adopt-digital-twins-2025",
-            "title": "New Urban Use Cases Drive Over 500 Cities to Adopt Digital Twins by 2025"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "Cities are using digital twins of themselves to model the interplay of real-world infrastructure, topography, movement, and population.",
-          "verdict": "faded",
-          "about": {
-            "title": "City-Scale Digital Twins",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-267"
-        },
-        {
-          "year": 2024,
-          "statement": "True-to-reality digital twins are revolutionizing industries from autonomous vehicles to smart cities by enabling virtual testing and optimization of complex real-world systems.",
-          "verdict": null,
-          "about": {
-            "title": "Industrial True-to-Reality Simulations and Digital Twins",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-145"
-        },
-        {
-          "year": 2025,
-          "statement": "Digital twins are replicas of physical structures that evolve alongside their realworld counterparts, thanks to continuous input from sensors and other technologies, making them invaluable for predictive maintenance and planning.",
-          "verdict": null,
-          "about": {
-            "title": "Digital Twin Predictive Planning",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-513"
-        }
-      ]
-    },
-    "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
-      "level": 8,
-      "explainer": "digital-curb-management",
-      "explainer_text": {
-        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
-        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
-      },
-      "description": [
-        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
-        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
-        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "2012-09-21",
-          "event": "PARC filed a patent for just-in-time loading zone parking: a delivery driver books a curb space ahead of arrival, an occupancy sensor checks the space, and the space returns to short-term parking after the delivery.",
-          "confidence": "high",
-          "source": {
-            "url": "https://patents.google.com/patent/US9213957",
-            "title": "US9213957B2 - Computer-implemented system and method for providing just-in-time loading zone parking"
+            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
+            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
           }
         },
         {
           "level": 7,
-          "reached_on": "2019-08",
-          "event": "DDOT ran a three-month curbFlow pilot in Washington, DC. Nine commercial loading zones replaced curb parking, and drivers reserved loading time online, on demand or in advance. DDOT reported a 64% drop in double parking.",
+          "reached_on": "2014-08",
+          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.smartcitiesdive.com/news/curbflow-pilot-reduced-double-parking-in-dc-by-64/567268/",
-            "title": "curbFlow pilot reduced double parking in DC by 64%"
+            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
+            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
           }
         },
         {
           "level": 8,
-          "reached_on": "2024-04-06",
-          "event": "Populus won a Sourcewell cooperative Curb Management Contract, so agencies can buy its Curb Manager platform. The platform digitizes curb regulations, offers APIs to monitor curb activity, and provides analytics for dynamic management and digital permits.",
+          "reached_on": "2014-09-30",
+          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
           "confidence": "medium",
           "source": {
-            "url": "https://www.parking-mobility.org/news/populus-awarded-contract-through-sourcewell-to-support-smart-grant-recipients",
-            "title": "Populus Awarded Parking and Curbside Management Contract through Sourcewell to Support SMART Grant Recipients"
+            "url": "https://cyberdyne.jp/en/?p=22600",
+            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
           }
         }
       ],
       "forecasts": [
         {
-          "year": 2021,
-          "statement": "U.S. cities are embracing “curb management” tech as e-commerce, food delivery, and rideshare services crowd building-front spaces.",
-          "verdict": "faded",
+          "year": 2023,
+          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
+          "verdict": "persisted",
           "about": {
-            "title": "Pricing the Curb",
+            "title": "Superhuman Abilities",
             "relation": "same"
           },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-249"
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
+        },
+        {
+          "year": 2024,
+          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
+          "verdict": null,
+          "about": {
+            "title": "Superhuman Abilities",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
+        }
+      ]
+    },
+    "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
+      "level": 8,
+      "explainer": "airline-disruption-recovery-ai",
+      "explainer_text": {
+        "headline": "AI tests many recovery plans at once, within limits such as crew duty times and airport availability.",
+        "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
+      },
+      "description": [
+        "Airline disruption recovery AI addresses the complex challenge of managing irregular operations (IRROPS) in commercial aviation. When flights are disrupted by weather, mechanical issues, or other factors, AI systems use advanced optimization and machine learning to coordinate aircraft repositioning, crew reassignments, and passenger rebookings. These systems navigate regulatory constraints like crew duty times and airport availability, processing vast operational data to generate recovery scenarios rapidly.",
+        "The aviation industry incurs significant financial losses annually due to IRROPS. Traditional manual recovery processes are often suboptimal due to time pressure and cognitive load. AI optimization engines evaluate numerous recovery paths simultaneously, minimizing total disruption by considering factors such as positioning costs, crew legality, and passenger itinerary value. Early deployments show AI-assisted recovery can reduce disruption duration by identifying feasible solutions in seconds.",
+        "Major carriers are integrating AI-powered IRROPS tools as decision-support systems, combining algorithmic speed with human oversight. These systems are increasingly incorporating predictive capabilities to anticipate disruptions proactively. As airline networks grow, efficient disruption recovery becomes a competitive differentiator, aligning with industry trends toward data-driven operations."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1984-02",
+          "event": "Teodorović and Guberinić published an optimal dispatching strategy for an airline network after a schedule perturbation. It formulates aircraft-only disruption recovery.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/eee/ejores/v15y1984i2p178-182.html",
+            "title": "Optimal dispatching strategy on an airline network after a schedule perturbation"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1990-08",
+          "event": "Teodorović and Stojković published a heuristic that rebuilds the daily airline schedule when aircraft leave service. It minimizes cancelled flights, then total passenger delay. The authors tested it on numerical examples.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iaorifors.com/paper/3652",
+            "title": "Model for operational daily airline scheduling"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1992-08",
+          "event": "United Airlines put its System Operations Advisor into live use in its operations control center in August 1992. It supports flight delay and cancellation decisions and aircraft swaps using network models. It saved over 27,000 delay minutes from October 1993 to March 1994.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/inm/orinte/v26y1996i2p50-58.html",
+            "title": "System Operations Advisor: A Real-Time Decision Support System for Managing Airline Operations at United Airlines"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-06",
+          "event": "Continental Airlines used CrewSolver, an optimization crew-recovery system that CALEB Technologies built, in live operations. It handled the June 2001 Houston flood and later the 11 September 2001 attacks. CALEB's patent was filed in July 1999 (US6408276).",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.eurekalert.org/news-releases/485209",
+            "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
+          }
         }
       ]
     },
@@ -9173,171 +9338,6 @@
           "source": {
             "url": "https://www.aviationpros.com/home/news/10371498/taxibot-completes-test-runs-in-frankfurt",
             "title": "TaxiBot completes test runs in Frankfurt"
-          }
-        }
-      ]
-    },
-    "tech:biometric-e-gates-f56f43f7-a75f-4f9a-96cc-34504cb96a7c": {
-      "level": 9,
-      "explainer": "biometric-e-gates",
-      "explainer_text": {
-        "headline": "The gate stays locked until a live face matches the one on record.",
-        "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
-      },
-      "description": [
-        "Automated border control gates use facial recognition and biometric verification to process travelers without human intervention. These systems integrate high-resolution cameras with facial recognition algorithms, comparing live images against passport data or pre-registered databases. Some also incorporate iris or fingerprint scanning for enhanced accuracy. The physical gate remains locked until successful identity verification, at which point it opens automatically.",
-        "Biometric e-gates address the growing pressure on aviation and border security to process more travelers efficiently while maintaining security. They dramatically reduce processing times per passenger, allowing airports to reallocate human officers to security oversight and exception handling. This automation minimizes human error and creates detailed audit trails. For travelers, it offers a faster, more predictable experience.",
-        "Major international airports worldwide have deployed these gates, with adoption accelerating. They are increasingly integrated into broader \"smooth travel\" initiatives, where biometrics are used across the airport journey. This convergence points to a future where physical travel documents may be replaced by digital biometric credentials, transforming passenger experience and addressing security and efficiency needs."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1963-01-30",
-          "event": "Woody Bledsoe (Panoramic Research) wrote a proposal to find out if existing technology could build a machine that identifies a person from a photograph. Archivists call it the first known attempt at computerized facial recognition, which is the key function of a face-verification e-gate.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://archive.org/details/firstfacialrecognitionresearch/FirstReport/",
-            "title": "A Facial Recognition Project Report"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1966",
-          "event": "Bledsoe reported a large-scale man-machine facial recognition experiment. An operator marked facial feature coordinates and a computer matched faces in a database of over 2,000 photographs.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.historyofinformation.com/detail.php?id=2126",
-            "title": "Woody Bledsoe, Helen Chan Wolf and Charles Bisson: early facial recognition"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1993-05",
-          "event": "INSPASS pilot: unmanned kiosks verified enrolled frequent travellers by hand geometry and opened a gate automatically, starting at Newark on 1993-05-24 and JFK on 1993-06-01, with 27,221 enrolled by mid-1994.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://oig.justice.gov/archives/reports/INS/a9508/index.htm",
-            "title": "Immigration and Naturalization Service audit report 95-8 (INSPASS pilot)"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2004-06",
-          "event": "UK Home Office signed a five-year contract with Sagem to supply the Iris Recognition Immigration System, with iris barriers first installed at Heathrow terminals 2 and 4 and more airports to follow in 2005.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://tollbit.theregister.com/2004/06/15/iris_scanning/",
-            "title": "Iris scanning for air travellers"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2023-03",
-          "event": "Acuity Market Intelligence data reported biometric e-gates at about 250 airports in 100 countries, with over 3,600 automated border control gates, from several suppliers.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
-            "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
-          }
-        }
-      ]
-    },
-    "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
-      "level": 8,
-      "explainer": "airline-disruption-recovery-ai",
-      "explainer_text": {
-        "headline": "AI tests many recovery plans at once, within limits such as crew duty times and airport availability.",
-        "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
-      },
-      "description": [
-        "Airline disruption recovery AI addresses the complex challenge of managing irregular operations (IRROPS) in commercial aviation. When flights are disrupted by weather, mechanical issues, or other factors, AI systems use advanced optimization and machine learning to coordinate aircraft repositioning, crew reassignments, and passenger rebookings. These systems navigate regulatory constraints like crew duty times and airport availability, processing vast operational data to generate recovery scenarios rapidly.",
-        "The aviation industry incurs significant financial losses annually due to IRROPS. Traditional manual recovery processes are often suboptimal due to time pressure and cognitive load. AI optimization engines evaluate numerous recovery paths simultaneously, minimizing total disruption by considering factors such as positioning costs, crew legality, and passenger itinerary value. Early deployments show AI-assisted recovery can reduce disruption duration by identifying feasible solutions in seconds.",
-        "Major carriers are integrating AI-powered IRROPS tools as decision-support systems, combining algorithmic speed with human oversight. These systems are increasingly incorporating predictive capabilities to anticipate disruptions proactively. As airline networks grow, efficient disruption recovery becomes a competitive differentiator, aligning with industry trends toward data-driven operations."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1984-02",
-          "event": "Teodorović and Guberinić published an optimal dispatching strategy for an airline network after a schedule perturbation. It formulates aircraft-only disruption recovery.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ideas.repec.org/a/eee/ejores/v15y1984i2p178-182.html",
-            "title": "Optimal dispatching strategy on an airline network after a schedule perturbation"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1990-08",
-          "event": "Teodorović and Stojković published a heuristic that rebuilds the daily airline schedule when aircraft leave service. It minimizes cancelled flights, then total passenger delay. The authors tested it on numerical examples.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://iaorifors.com/paper/3652",
-            "title": "Model for operational daily airline scheduling"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1992-08",
-          "event": "United Airlines put its System Operations Advisor into live use in its operations control center in August 1992. It supports flight delay and cancellation decisions and aircraft swaps using network models. It saved over 27,000 delay minutes from October 1993 to March 1994.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ideas.repec.org/a/inm/orinte/v26y1996i2p50-58.html",
-            "title": "System Operations Advisor: A Real-Time Decision Support System for Managing Airline Operations at United Airlines"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-06",
-          "event": "Continental Airlines used CrewSolver, an optimization crew-recovery system that CALEB Technologies built, in live operations. It handled the June 2001 Houston flood and later the 11 September 2001 attacks. CALEB's patent was filed in July 1999 (US6408276).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.eurekalert.org/news-releases/485209",
-            "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
-          }
-        }
-      ]
-    },
-    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
-      "level": 8,
-      "explainer": "robotic-electronic-skins-e-skins",
-      "explainer_text": {
-        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
-        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
-      },
-      "description": [
-        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
-        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
-        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1989",
-          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19890016073",
-            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-06",
-          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
-            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-10",
-          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
-            "title": "New Collaborative Robot APAS assistant from BOSCH"
           }
         }
       ]
@@ -9479,6 +9479,83 @@
         }
       ]
     },
+    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
+      "level": 6,
+      "explainer": "humanoid-robots",
+      "explainer_text": {
+        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
+        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
+      },
+      "description": [
+        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
+        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
+        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1968-01",
+          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
+            "title": "Zero moment point"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1969",
+          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
+            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1993",
+          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
+          "confidence": "low",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996-12",
+          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
+        },
+        {
+          "year": 2025,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
+        }
+      ]
+    },
     "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00": {
       "level": 7,
       "explainer": "quantum-compass",
@@ -9561,83 +9638,6 @@
             "url": "https://www.defenceconnect.com.au/joint-capabilities/16441-q-ctrl-delivers-breakthrough-quantum-navigation-trial-with-royal-australian-navy",
             "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
           }
-        }
-      ]
-    },
-    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
-      "level": 6,
-      "explainer": "humanoid-robots",
-      "explainer_text": {
-        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
-        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
-      },
-      "description": [
-        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
-        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
-        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1968-01",
-          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
-            "title": "Zero moment point"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
-            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1993",
-          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
-          "confidence": "low",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996-12",
-          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
-        },
-        {
-          "year": 2025,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
         }
       ]
     }
