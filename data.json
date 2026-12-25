@@ -7016,15 +7016,6 @@
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
-      "explainer_text": {
-        "headline": "Posts that push one narrative in step across channels give a coordinated campaign away.",
-        "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
-      },
-      "description": [
-        "These platforms continuously scan multiple media channels, including social networks, messaging apps, news outlets, and forums, to identify patterns of coordinated influence campaigns. Core techniques involve network analysis for synchronized posting, natural language processing for narrative propagation, and machine learning models trained to recognize inauthentic activity. They distinguish organic discourse from orchestrated campaigns designed to manipulate opinion, sow discord, or undermine trust.",
-        "This capability allows defense and government organizations to detect influence operations early, before narratives become entrenched. It also supports counter-messaging strategies, such as pre-exposing populations to weakened disinformation to build resilience. Foreign interference campaigns have amplified divisions and undermined electoral integrity in democratic processes, making these platforms increasingly relevant.",
-        "Early deployments are primarily within military intelligence and national security agencies. Research institutions and technology companies are developing parallel systems for studying information warfare. Notably, in February 2026, NATO NCIA selected a consortium to build an Information Environment Assessment Capability, integrating media monitoring, narrative intelligence, and trend detection."
-      ],
       "history": [
         {
           "level": 1,
@@ -7081,15 +7072,6 @@
     "tech:digital-curb-management-102e79d3-baeb-45e8-b340-7012fe0a77c8": {
       "level": 8,
       "explainer": "digital-curb-management",
-      "explainer_text": {
-        "headline": "Software reassigns the same stretch of curb as demand shifts between deliveries, rides and transit.",
-        "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
-      },
-      "description": [
-        "Urban curb space is a highly contested resource, leading to congestion and safety issues due to competing demands from deliveries, ride-hailing, transit, and parking. Traditional static management methods are inadequate for the dynamic needs of modern cities, especially with the rise of e-commerce and ride-sharing. Digital curb management transforms this fixed asset into a flexible, data-driven resource optimized in real-time.",
-        "The technology integrates data from cameras, sensors, and vehicle GPS to create a real-time view of curb utilization. Computer vision and machine learning predict demand, enabling dynamic pricing and allocation. Users can reserve space via mobile apps, and digital displays replace static signage. Enforcement is streamlined through automated alerts.",
-        "Several cities are piloting these systems, showing reductions in dwell times and illegal parking. These platforms allow for flexible prioritization of curb access, such as for EV charging or commercial loading. As urban logistics evolve, digital curb management provides the adaptable infrastructure needed for emerging transport modes and integrated mobility ecosystems."
-      ],
       "history": [
         {
           "level": 2,
@@ -7225,15 +7207,6 @@
     "tech:post-quantum-cryptography-41018b06-963b-47f8-98a6-10cae2661d6f": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
-      "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
-      },
-      "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
-      ],
       "history": [
         {
           "level": 1,
@@ -7382,15 +7355,6 @@
     "tech:post-quantum-cryptography-4392a6e4-3c15-4c2d-8ccf-0ea3e766b86c": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
-      "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
-      },
-      "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
-      ],
       "history": [
         {
           "level": 1,
@@ -7539,15 +7503,6 @@
     "tech:post-quantum-cryptography-5303cdca-7bb4-4bb0-b60c-9494fe70e585": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
-      "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
-      },
-      "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
-      ],
       "history": [
         {
           "level": 1,
@@ -7696,15 +7651,6 @@
     "tech:self-healing-grid-algorithms-fa1595c7-97c8-4623-952a-0c0a7d4e14c2": {
       "level": 7,
       "explainer": "self-healing-grid-algorithms",
-      "explainer_text": {
-        "headline": "Software finds a fault, cuts out the damaged section and feeds the rest by another path.",
-        "caption": "Outages can be much shorter, because the network detects, isolates and reroutes on its own, in milliseconds."
-      },
-      "description": [
-        "Self-healing grid algorithms leverage AI and machine learning to create autonomous power networks capable of detecting, diagnosing, and responding to faults in milliseconds. These systems continuously monitor grid conditions via distributed sensors and smart meters, analyzing anomalies to identify potential failures before they escalate. Upon detecting a fault, the algorithms rapidly isolate the affected section and calculate optimal power rerouting strategies to restore service while maintaining system stability.",
-        "This technology is crucial for modernizing power infrastructure, especially with increasing grid complexity, distributed energy resources, and the impact of extreme weather. Self-healing algorithms can significantly reduce outage durations, enable predictive maintenance by identifying equipment degradation, and facilitate the integration of variable renewable energy sources. They help balance supply and demand across increasingly decentralized networks.",
-        "Early deployments in pilot programs across North America, Europe, and Asia have demonstrated measurable improvements in reliability and customer satisfaction. The convergence of advanced metering, edge computing, and improved communication networks makes widespread adoption increasingly feasible, positioning these algorithms as essential for resilient power systems."
-      ],
       "history": [
         {
           "level": 2,
@@ -7741,15 +7687,6 @@
     "tech:containerized-solar-mini-grid-systems-f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a": {
       "level": 8,
       "explainer": "containerized-solar-mini-grid-systems",
-      "explainer_text": {
-        "headline": "A shipping container holds the system that powers a village without a national grid connection.",
-        "caption": "Power is generated and distributed on site, and the containerized format cuts deployment from months to weeks."
-      },
-      "description": [
-        "Containerized solar mini-grids are self-contained generation and distribution systems designed for off-grid electrification. These units, housed within shipping containers, generate and distribute power on-site, eliminating the need for a national grid connection. A single system is capable of powering a village with 500 to 5,000 inhabitants. The containerized format significantly accelerates deployment, reducing the time from months to mere weeks.",
-        "The need for such solutions is substantial, with estimates suggesting over 160,000 mini-grids are required to power 380 million people in Africa by 2030, representing a significant investment. Recent deployments, such as REA's initiative to build over 900 mini-grids towards a target of 1,350, highlight the ongoing efforts to scale these systems and provide energy access to millions.",
-        "While these systems offer a viable path to electrification for underserved populations, their widespread adoption and integration, including considerations for future central grid connections, remain areas of active development and research. The focus is on efficient planning and scaling to meet the vast energy access gap."
-      ],
       "history": [
         {
           "level": 6,
@@ -7786,15 +7723,6 @@
     "tech:decentralized-identifiers-ab9a3ca0-87b6-4d53-974d-8c3a8cfd1260": {
       "level": 8,
       "explainer": "decentralized-identifiers",
-      "explainer_text": {
-        "headline": "The user controls the identifier, and a verifier checks it against a public key on a ledger.",
-        "caption": "Identity can be verified without an intermediary, which removes the central authority as a single point of failure."
-      },
-      "description": [
-        "Decentralized Identifiers (DIDs) are cryptographically generated strings that users control, unlike traditional identifiers reliant on central authorities. They leverage distributed ledger technology, where a DID document containing public keys and service endpoints is linked to each DID. This enables verifiable identity claims without intermediaries, empowering users with self-sovereign identity.",
-        "DIDs address vulnerabilities of centralized systems, such as single points of failure and data breaches, by providing portable and interoperable identity credentials. This allows selective data presentation across platforms without account fragmentation or loss of control. The technology facilitates secure, privacy-preserving identity verification essential for cross-border transactions and digital services.",
-        "Early implementations are evident in government digital identity programs and enterprise authentication. Pilot programs demonstrate viability for educational credentials and supply chain provenance. DIDs align with data sovereignty trends and privacy regulations, positioning them as foundational infrastructure for future digital interactions."
-      ],
       "history": [
         {
           "level": 1,
@@ -7861,15 +7789,6 @@
     "tech:synthetic-identity-detection-0779ebc6-62b4-4502-8ed9-6273d2f98750": {
       "level": 8,
       "explainer": "synthetic-identity-detection",
-      "explainer_text": {
-        "headline": "AI tests how an identity's details connect, across records and institutions.",
-        "caption": "A persona built from stolen and invented data can be flagged before an account opens, even when standard verification misses it."
-      },
-      "description": [
-        "Synthetic identity fraud, a major threat in finance, involves criminals creating fake personas using stolen real data and fabricated details. These synthetic identities can build credit histories and operate undetected for extended periods, leading to significant institutional losses. Advanced AI and machine learning systems are employed to detect these constructs by analyzing data coherence, velocity checks, and cross-institutional patterns that human review and standard verification miss.",
-        "The financial services industry faces increasing pressure from this fraud type, as synthetic identities often bypass traditional Know Your Customer (KYC) and verification processes. These systems are crucial for intercepting fraudulent applications before account opening, protecting financial assets and ecosystem integrity.",
-        "Major financial institutions and credit bureaus are integrating these detection capabilities into their fraud prevention infrastructure. Early deployments show success in flagging suspicious applications and reducing fraud losses. The technology continues to adapt to evolving fraud tactics, incorporating new data sources and analytical methods to distinguish genuine identities from fabrications."
-      ],
       "history": [
         {
           "level": 3,
@@ -8026,15 +7945,6 @@
     "tech:cyber-physical-security-platform-50910500-d0b5-4fc4-b33f-38a82c8c9b70": {
       "level": 9,
       "explainer": "cyber-physical-security-platform",
-      "explainer_text": {
-        "headline": "One platform links events from IT networks and control systems to spot attacks that cross both.",
-        "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
-      },
-      "description": [
-        "These platforms offer integrated security for systems that combine digital control with physical processes, where cyber threats can lead to direct physical harm. They monitor both IT networks and operational technology (OT) systems, such as industrial control systems and SCADA, to detect anomalies, identify threats, and coordinate responses across both domains. Utilizing AI and machine learning, these platforms can identify attack patterns, correlate events between IT and OT, and automate threat responses while ensuring the safe operation of physical processes.",
-        "The technology addresses the specific security challenges of cyber-physical systems, where digital attacks can cause physical damage, safety hazards, or service disruptions. Unlike traditional IT security, these platforms account for the physical consequences of attacks and the distinct requirements of OT. They bridge this gap by providing unified protection that understands both the digital and physical aspects of the systems they secure.",
-        "At TRL 6, these platforms are being deployed in various applications, though integration and effectiveness are still developing. Challenges include the complexity of integrating IT and OT security, ensuring responses do not compromise safety, detecting sophisticated attacks, and managing system diversity. As cyber-physical systems become more prevalent and attacks increase, robust security becomes essential for protecting critical infrastructure and industrial systems."
-      ],
       "history": [
         {
           "level": 3,
@@ -8081,15 +7991,6 @@
     "tech:digital-twin-mobility-73312b0a-3190-4eb7-8ae4-3afce7a85d5f": {
       "level": 7,
       "explainer": "digital-twin-mobility",
-      "explainer_text": {
-        "headline": "A live copy of the transport network tries a new signal timing before the street gets it.",
-        "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
-      },
-      "description": [
-        "Digital Twin Mobility constructs dynamic, virtual replicas of entire transportation networks, integrating real-time data from sensors, vehicles, and transit systems. This creates a continuously updated mirror of the physical environment, going beyond simple simulations. Advanced data fusion techniques combine information from IoT, cameras, and mobile devices to build a comprehensive digital representation. The system incorporates predictive algorithms and machine learning to anticipate traffic patterns, identify bottlenecks, and model incident impacts across the network.",
-        "This technology addresses the reactive nature of traditional traffic management by enabling proactive control. It allows transportation authorities to test interventions, such as infrastructure changes or signal timing adjustments, in the virtual environment before real-world implementation. This is crucial for managing complex, multimodal networks and integrating emerging services like ride-sharing and autonomous vehicles without disruption.",
-        "Early implementations in several cities have focused on corridor management and event planning. Transportation agencies are exploring its use for long-term planning, modeling demographic shifts and climate impacts. As computational power and data collection improve, digital twins are expected to move towards more autonomous, real-time optimization, fundamentally changing urban transportation planning and operations."
-      ],
       "history": [
         {
           "level": 1,
@@ -8248,15 +8149,6 @@
     "tech:predictive-maintenance-ai-f38009de-401b-49ae-bb83-cce834a56dcd": {
       "level": 9,
       "explainer": "predictive-maintenance-ai",
-      "explainer_text": {
-        "headline": "A wearing machine shakes differently, and a model reads that change to forecast the failure.",
-        "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
-      },
-      "description": [
-        "Predictive maintenance AI uses machine learning to analyze equipment sensor data and forecast failures before they occur. Models are trained on historical failure patterns plus real-time sensor data, from vibration sensors, thermal imaging, acoustic monitors, oil analysis and telemetry. Sensor inputs include vibration, acoustic signatures, temperature and pressure data. The systems detect early signs of equipment degradation and subtle patterns that indicate developing problems. Advanced implementations use anomaly detection, time-series forecasting and classification to diagnose failure modes. The technology also integrates with CMMS to automate work order generation and optimize maintenance schedules.",
-        "Traditional maintenance is either reactive or time-based preventive: reactive maintenance leads to catastrophic failures, and time-based maintenance wastes parts that still have remaining life. Unplanned equipment failures cause production downtime, emergency repairs and safety risks. Predictive maintenance lets operators schedule maintenance proactively during planned downtime instead of reactively. It enables a shift from reactive or time-based maintenance to condition-based and predictive maintenance. Condition-based strategies extend equipment lifespan, cut spare parts inventory costs and let crews plan work.",
-        "As of 2026, manufacturers, utilities and transportation companies are deploying these systems. Early adopters report significant improvements in asset availability. Equipment makers embed sensors and connectivity in new machinery, while retrofit solutions serve legacy assets. Cloud-based platforms offer predictive maintenance as a service, which lowers barriers for mid-sized operators. Digital twin simulations and edge computing analysis on the equipment are evolving parts of the technology. The main limit is cost, since the technology requires significant investment in sensors, data infrastructure and expertise."
-      ],
       "history": [
         {
           "level": 1,
@@ -8323,15 +8215,6 @@
     "tech:resilient-microgrids-98803174-7adf-41f2-a91d-d47e1837be2f": {
       "level": 8,
       "explainer": "resilient-microgrids",
-      "explainer_text": {
-        "headline": "A microgrid disconnects from a failed main grid and keeps serving its local loads.",
-        "caption": "Critical facilities such as hospitals can stay powered while grid-forming inverters hold voltage and frequency stable."
-      },
-      "description": [
-        "A microgrid integrates distributed energy resources, such as solar, wind, battery storage and backup generators, within a defined area. It can island from the main grid and keep supplying local loads. The transition between grid-connected and islanded modes depends on control systems and grid-forming inverters. Control is hierarchical: local controllers manage individual assets, while higher-level systems optimize the microgrid and keep voltage and frequency stable. A microgrid can also include combined heat and power, smart inverters, energy management software and communication networks.",
-        "Centralized grids face cascading failure risk, where one failure can cause widespread blackouts. Extreme weather increasingly damages grid infrastructure, which drives demand for microgrids. Microgrids protect critical facilities such as hospitals, data centers, emergency centers, water plants and telecom hubs. Backup generators need fuel deliveries that may be impossible in widespread emergencies, and they emit pollutants. Microgrids with renewables and storage can sustain operations for extended periods and reduce energy costs through optimized dispatch and grid services. They can also cut dependence on expensive peak power and diesel backup, which lowers costs in high-cost or unreliable-grid regions.",
-        "ABI Research estimated about 28,500 microgrids worldwide in 2025, rising to more than 77,000 by 2030. As of 2026, the resilient microgrid market is growing rapidly. Communities across North America, Europe and Asia are deploying resilient microgrids. Microgrids serve Arctic villages and tropical islands where grid extension is uneconomic. Utilities in wildfire and hurricane regions are building community microgrids that sustain neighborhoods in prolonged outages. University campuses and industrial parks increasingly adopt microgrids for resilience and on-site renewables. Falling battery and renewable costs improve microgrid economics and raise municipal interest. Regulatory frameworks increasingly recognize the value of resilience services. Microgrids complement rather than replace the traditional grid, and they are moving from niche to essential infrastructure."
-      ],
       "history": [
         {
           "level": 2,
@@ -8430,15 +8313,6 @@
     "tech:self-sovereign-identity-wallets-74280eca-f764-4788-ba17-14e9d9e89681": {
       "level": 8,
       "explainer": "self-sovereign-identity-wallets",
-      "explainer_text": {
-        "headline": "The wallet shares one signed credential detail and keeps the rest with its owner.",
-        "caption": "A verifier can check the issuer's signature, often using public keys and a distributed ledger, without relying on the issuer each time."
-      },
-      "description": [
-        "Self-Sovereign Identity (SSI) Wallets are digital applications that enable individuals to store, manage, and selectively share verifiable credentials. These credentials, cryptographically signed by trusted issuers, can represent anything from educational degrees to professional licenses. Unlike traditional systems where data is held by centralized entities, SSI wallets place users in control of their identity information. The underlying technology often leverages distributed ledgers and public-key cryptography to ensure the integrity and verifiability of credentials without constant reliance on the issuer.",
-        "These wallets address significant issues in current digital identity management, including data fragmentation, security vulnerabilities, and privacy concerns. By allowing users to share only necessary information (selective disclosure), SSI wallets minimize data exposure and streamline verification processes across various services. This user-centric approach also offers a path for individuals lacking formal identification to build a portable, verifiable digital identity.",
-        "Early implementations are being piloted in sectors like border control, employment, and healthcare, with some jurisdictions exploring SSI for official identification. These systems allow for the presentation of verified credentials from mobile devices, enhancing convenience and privacy. As data privacy becomes a greater concern and digital identity standards evolve, SSI wallets are poised to become a foundational element of user-controlled digital infrastructure."
-      ],
       "history": [
         {
           "level": 1,
@@ -8492,163 +8366,7 @@
         }
       ]
     },
-    "tech:post-quantum-cryptography-pqc-bb2f7caf-9362-4b1c-884f-68970a7b0757": {
-      "level": 9,
-      "explainer": "post-quantum-cryptography",
-      "explainer_text": {
-        "headline": "Post-quantum cryptography locks data with math designed to withstand quantum computers.",
-        "caption": "Data harvested today is meant to stay unreadable later, while RSA and ECC are vulnerable to Shor's algorithm."
-      },
-      "description": [
-        "Post-quantum cryptography (PQC) is a set of encryption algorithms designed to stay secure against attacks from quantum computers, and also against classical computers. RSA and elliptic curve cryptography rely on the difficulty of factoring large numbers and solving discrete logarithms. Shor's algorithm on a sufficiently powerful quantum computer could break both. PQC replaces them with algorithms built on other mathematical problems. Its families include lattice-based, hash-based, code-based and multivariate cryptography.",
-        "Under harvest now, decrypt later, adversaries collect encrypted data today to decrypt it once powerful quantum computers exist. Data that must stay confidential for years is exposed to this attack before a quantum computer is built. IonQ projected in June 2025 that a cryptographically relevant quantum computer could arrive by 2028.",
-        "On 2024-08-13 NIST finalized three standards after years of evaluation: FIPS 203, FIPS 204 and FIPS 205. FIPS 203 is ML-KEM, the Module-Lattice-Based Key-Encapsulation Mechanism, derived from Kyber. FIPS 204 is ML-DSA, derived from Dilithium, and FIPS 205 is SLH-DSA, derived from SPHINCS+. FALCON becomes FN-DSA in FIPS 206, which was not finalized in 2024. In March 2025 NIST selected HQC as a backup key encapsulation mechanism to ML-KEM. NIST IR 8547 was finalized on 2026-10-27, and it and the US federal deadlines show the standards are in deployment. As of 2026 the US mandates quantum-resistant cryptography for federal systems, and governments have issued directives mandating evaluation and adoption of it. Hybrid approaches combining classical and post-quantum algorithms are used during the transition, which is expected to unfold gradually over the next decade."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1978-04-15",
-          "event": "R. J. McEliece (JPL) described a public-key cryptosystem based on algebraic coding theory, the origin of code-based PQC.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ipnpr.jpl.nasa.gov/progress_report/42-44/44N.html",
-            "title": "A Public-Key Cryptosystem Based On Algebraic Coding Theory (DSN Progress Report 42-44)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2014-08",
-          "event": "Bos, Costello, Naehrig and Stebila built a ring-LWE key exchange into TLS cipher suites in OpenSSL and benchmarked it against ECDH with the Apache web server, as a lattice-based post-quantum handshake.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.microsoft.com/en-us/research/publication/post-quantum-key-exchange-for-the-tls-protocol-from-the-ring-learning-with-errors-problem/",
-            "title": "Post-quantum Key Exchange for the TLS Protocol from the Ring Learning with Errors Problem"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2016-07",
-          "event": "Google ran the CECPQ1 experiment (NewHope plus X25519) in Chrome with Google servers and measured latency, finding no unexpected impediment to deployment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.imperialviolet.org/2016/11/28/cecpq1.html",
-            "title": "CECPQ1 results"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2022-04-08",
-          "event": "OpenSSH 9.0 made the hybrid Streamlined NTRU Prime + x25519 key exchange the default in ssh and sshd.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.openssh.org/txt/release-9.0",
-            "title": "OpenSSH 9.0 release notes"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-10",
-          "event": "Hybrid X25519MLKEM768 is on by default in Chrome, Firefox, Go, OpenSSL and Apple OSes, and a majority of human traffic to Cloudflare uses post-quantum key exchange.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.cloudflare.com/pq-2025",
-            "title": "The state of the post-quantum Internet in 2025"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2021,
-          "statement": "U.S. National Institute of Standards and Technology will recommend new guidelines in 2021 to help organizations transition to new cryptography standards.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-348"
-        },
-        {
-          "year": 2022,
-          "statement": "Quantum computing poses a serious risk to current cryptography standards, as they are able to solve much more complex problems than what classical computers can tackle today.",
-          "verdict": "renamed",
-          "about": {
-            "title": "Updating Post-Quantum Cryptography Standards",
-            "relation": "broader"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-441"
-        },
-        {
-          "year": 2023,
-          "statement": "Q-day: the day quantum computers break the internet.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-447"
-        },
-        {
-          "year": 2023,
-          "statement": "Postquantum Cryptography: innovation trigger, plateau in 2-5 years",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2023-006"
-        },
-        {
-          "year": 2024,
-          "statement": "Experts predict that quantum computers, which could mature within five to 20 years, will have significant implications for cybersecurity because of their ability to break existing encryption methods and digital signatures.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tech-trends-2025-005"
-        },
-        {
-          "year": 2024,
-          "statement": "Deloitte predicts that the number of companies, and the dollars spent, working on implementing post quantum cryptography standards will quadruple in 2025 compared with 2023.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/deloitte-tmt-predictions-2025-016"
-        },
-        {
-          "year": 2024,
-          "statement": "“Q-Day” refers to the threshold when quantum computers can crack traditional internet-securing encryption protocols.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-485"
-        },
-        {
-          "year": 2025,
-          "statement": "The emergence of quantum computing presents new opportunities.",
-          "verdict": null,
-          "about": {
-            "title": "Quantum Resistant Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-137"
-        },
-        {
-          "year": 2025,
-          "statement": "While white hat teams attempt to break encryption, other researchers are working on developing quantum-safe cryptography to replace the widely-used encryption methods that secure much of today’s digital information.",
-          "verdict": null,
-          "about": {
-            "title": "Postquantum Cryptography",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-483"
-        }
-      ]
-    },
+    "tech:post-quantum-cryptography-pqc-bb2f7caf-9362-4b1c-884f-68970a7b0757": {},
     "tech:vehicle-to-grid-v2g-integration-ec2f6c99-8b7b-4aac-9957-93a036524993": {
       "level": 7,
       "explainer": "vehicle-to-grid",
@@ -8753,6 +8471,275 @@
             "relation": "same"
           },
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-387"
+        }
+      ]
+    },
+    "tech:evtol-aircraft-f421f293-847f-48fa-9718-be0ce9f78189": {
+      "level": 7,
+      "explainer": "evtol-aircraft",
+      "explainer_text": {
+        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
+        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
+      },
+      "description": [
+        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
+        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
+        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2008-07",
+          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20080021214",
+            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-09-13",
+          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20110011311",
+            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2011-06",
+          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
+            "title": "AgustaWestland Unveils Revolutionary Project Zero"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-10",
+          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
+            "title": "Manned first flight writes aviation history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-07-14",
+          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
+          "confidence": "low",
+          "source": {
+            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
+            "title": "EHang Holds AAV Sightseeing Flight Trial"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Flying Taxis",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
+        },
+        {
+          "year": 2020,
+          "statement": "The first flying taxi stations are opening in 2020.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
+        },
+        {
+          "year": 2021,
+          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
+        },
+        {
+          "year": 2022,
+          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
+        },
+        {
+          "year": 2023,
+          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
+        },
+        {
+          "year": 2024,
+          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
+        },
+        {
+          "year": 2025,
+          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
+        }
+      ]
+    },
+    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
+      "level": 8,
+      "explainer": "robotic-electronic-skins-e-skins",
+      "explainer_text": {
+        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
+        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
+      },
+      "description": [
+        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
+        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
+        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19890016073",
+            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-06",
+          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
+            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-10",
+          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
+            "title": "New Collaborative Robot APAS assistant from BOSCH"
+          }
+        }
+      ]
+    },
+    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
+      "level": 8,
+      "explainer": "active-industrial-exoskeletons",
+      "explainer_text": {
+        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
+        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
+      },
+      "description": [
+        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
+        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
+        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1969",
+          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hardiman",
+            "title": "Hardiman"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1989",
+          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19900019738",
+            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2010-01-28",
+          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
+          "confidence": "low",
+          "source": {
+            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
+            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2014-08",
+          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
+            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-09-30",
+          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cyberdyne.jp/en/?p=22600",
+            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Superhuman Abilities",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
+        },
+        {
+          "year": 2024,
+          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
+          "verdict": null,
+          "about": {
+            "title": "Superhuman Abilities",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
         }
       ]
     },
@@ -8953,295 +8940,6 @@
         }
       ]
     },
-    "tech:airport-robotics-turnaround-automation-d88dc07d-34cc-4aac-b07b-1b28c413fa33": {
-      "level": 6,
-      "explainer": "airport-robotics-turnaround-automation",
-      "explainer_text": {
-        "headline": "Robots can inspect, clean and load one aircraft at the same time.",
-        "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
-      },
-      "description": [
-        "Airport turnaround operations, the critical process of servicing an aircraft between flights, are traditionally labor-intensive and time-sensitive. Manual tasks like baggage loading, cabin cleaning, and aircraft inspection are prone to delays and safety risks. Robotics and automation, including autonomous mobile robots, robotic arms, and inspection drones, are being introduced to enhance efficiency and safety. These systems utilize computer vision and machine learning to perform tasks with greater consistency and speed.",
-        "The economic pressure to minimize aircraft ground time is a key driver for automation. Faster turnarounds directly impact airline profitability by reducing lost revenue and cascading delays. Robotics enable parallel task execution, such as simultaneous cabin cleaning and cargo loading, compressing turnaround windows. Automation also addresses labor shortages in ground handling by taking over strenuous tasks, allowing human staff to focus on supervision and complex problem-solving, thereby improving safety and job satisfaction.",
-        "Early deployments are evident in major airports with autonomous cleaning machines and semi-automated baggage systems. Pilots of robotic tugs for precise aircraft positioning and experiments with automated cargo handling are underway. The trend points towards integrated ground support systems that communicate autonomously, optimizing operations and increasing gate utilization. This shift represents a move towards data-driven, unified airport management, essential for handling growing passenger volumes."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1985-03-29",
-          "event": "Sumitomo Heavy Industries filed the priority application for an aircraft washing apparatus with motorised washing carriages that follow the aircraft contour and operate fully automatically under computer control (US4668301, published 1987).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4668301A/en",
-            "title": "US4668301A - Method of and apparatus for washing aircraft"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1994-03",
-          "event": "Siegel (Carnegie Mellon) reported the ANDI mobile robot, designed and built to deploy eddy-current probes for aircraft inspection, and its performance testing.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19940026067",
-            "title": "Automation for nondestructive inspection of aircraft"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1994-06",
-          "event": "Carnegie Mellon built the ANDI prototype for aircraft skin inspection (surface-walking robot with eddy-current sensor and controlling PC) and tested it in the lab on a simulated aircraft panel.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rosap.ntl.bts.gov/view/dot/93481",
-            "title": "Development of an Automated Nondestructive Inspection (ANDI) System for Commercial Aircraft: Phase I"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2004",
-          "event": "Grenzebach Onero installed a robotic baggage loading system at Zurich Airport for a 12-month field trial; the test showed better load efficiency, less bag damage and fewer misloads.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.airport-technology.com/projects/zurich/",
-            "title": "Zurich International Airport (ZRH/LSZH) - Airport Technology"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011-03",
-          "event": "IAI, TLD, Airbus and Lufthansa LEOS ran final TaxiBot prototype test runs at Frankfurt, towing a Boeing 747 at nearly 30 km/h.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.aviationpros.com/home/news/10371498/taxibot-completes-test-runs-in-frankfurt",
-            "title": "TaxiBot completes test runs in Frankfurt"
-          }
-        }
-      ]
-    },
-    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
-      "level": 8,
-      "explainer": "active-industrial-exoskeletons",
-      "explainer_text": {
-        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
-        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
-      },
-      "description": [
-        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
-        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
-        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hardiman",
-            "title": "Hardiman"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1989",
-          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19900019738",
-            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2010-01-28",
-          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
-          "confidence": "low",
-          "source": {
-            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
-            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2014-08",
-          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
-            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-09-30",
-          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cyberdyne.jp/en/?p=22600",
-            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
-        },
-        {
-          "year": 2024,
-          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
-          "verdict": null,
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
-        }
-      ]
-    },
-    "tech:evtol-aircraft-f421f293-847f-48fa-9718-be0ce9f78189": {
-      "level": 7,
-      "explainer": "evtol-aircraft",
-      "explainer_text": {
-        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
-        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
-      },
-      "description": [
-        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
-        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
-        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2008-07",
-          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20080021214",
-            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-09-13",
-          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20110011311",
-            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2011-06",
-          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
-            "title": "AgustaWestland Unveils Revolutionary Project Zero"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011-10",
-          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
-            "title": "Manned first flight writes aviation history"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-07-14",
-          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
-          "confidence": "low",
-          "source": {
-            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
-            "title": "EHang Holds AAV Sightseeing Flight Trial"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Flying Taxis",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
-        },
-        {
-          "year": 2020,
-          "statement": "The first flying taxi stations are opening in 2020.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
-        },
-        {
-          "year": 2021,
-          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
-        },
-        {
-          "year": 2022,
-          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
-        },
-        {
-          "year": 2023,
-          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
-        },
-        {
-          "year": 2024,
-          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
-        },
-        {
-          "year": 2025,
-          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
-        }
-      ]
-    },
     "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
       "level": 8,
       "explainer": "airline-disruption-recovery-ai",
@@ -9293,51 +8991,6 @@
           "source": {
             "url": "https://www.eurekalert.org/news-releases/485209",
             "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
-          }
-        }
-      ]
-    },
-    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
-      "level": 8,
-      "explainer": "robotic-electronic-skins-e-skins",
-      "explainer_text": {
-        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
-        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
-      },
-      "description": [
-        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
-        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
-        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1989",
-          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19890016073",
-            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-06",
-          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
-            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-10",
-          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
-            "title": "New Collaborative Robot APAS assistant from BOSCH"
           }
         }
       ]
@@ -9479,6 +9132,148 @@
         }
       ]
     },
+    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
+      "level": 6,
+      "explainer": "humanoid-robots",
+      "explainer_text": {
+        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
+        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
+      },
+      "description": [
+        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
+        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
+        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1968-01",
+          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
+            "title": "Zero moment point"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1969",
+          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
+            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1993",
+          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
+          "confidence": "low",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996-12",
+          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
+        },
+        {
+          "year": 2025,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
+        }
+      ]
+    },
+    "tech:airport-robotics-turnaround-automation-d88dc07d-34cc-4aac-b07b-1b28c413fa33": {
+      "level": 6,
+      "explainer": "airport-robotics-turnaround-automation",
+      "explainer_text": {
+        "headline": "Robots can inspect, clean and load one aircraft at the same time.",
+        "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
+      },
+      "description": [
+        "Airport turnaround operations, the critical process of servicing an aircraft between flights, are traditionally labor-intensive and time-sensitive. Manual tasks like baggage loading, cabin cleaning, and aircraft inspection are prone to delays and safety risks. Robotics and automation, including autonomous mobile robots, robotic arms, and inspection drones, are being introduced to enhance efficiency and safety. These systems utilize computer vision and machine learning to perform tasks with greater consistency and speed.",
+        "The economic pressure to minimize aircraft ground time is a key driver for automation. Faster turnarounds directly impact airline profitability by reducing lost revenue and cascading delays. Robotics enable parallel task execution, such as simultaneous cabin cleaning and cargo loading, compressing turnaround windows. Automation also addresses labor shortages in ground handling by taking over strenuous tasks, allowing human staff to focus on supervision and complex problem-solving, thereby improving safety and job satisfaction.",
+        "Early deployments are evident in major airports with autonomous cleaning machines and semi-automated baggage systems. Pilots of robotic tugs for precise aircraft positioning and experiments with automated cargo handling are underway. The trend points towards integrated ground support systems that communicate autonomously, optimizing operations and increasing gate utilization. This shift represents a move towards data-driven, unified airport management, essential for handling growing passenger volumes."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1985-03-29",
+          "event": "Sumitomo Heavy Industries filed the priority application for an aircraft washing apparatus with motorised washing carriages that follow the aircraft contour and operate fully automatically under computer control (US4668301, published 1987).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4668301A/en",
+            "title": "US4668301A - Method of and apparatus for washing aircraft"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1994-03",
+          "event": "Siegel (Carnegie Mellon) reported the ANDI mobile robot, designed and built to deploy eddy-current probes for aircraft inspection, and its performance testing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19940026067",
+            "title": "Automation for nondestructive inspection of aircraft"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1994-06",
+          "event": "Carnegie Mellon built the ANDI prototype for aircraft skin inspection (surface-walking robot with eddy-current sensor and controlling PC) and tested it in the lab on a simulated aircraft panel.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/93481",
+            "title": "Development of an Automated Nondestructive Inspection (ANDI) System for Commercial Aircraft: Phase I"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2004",
+          "event": "Grenzebach Onero installed a robotic baggage loading system at Zurich Airport for a 12-month field trial; the test showed better load efficiency, less bag damage and fewer misloads.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.airport-technology.com/projects/zurich/",
+            "title": "Zurich International Airport (ZRH/LSZH) - Airport Technology"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-03",
+          "event": "IAI, TLD, Airbus and Lufthansa LEOS ran final TaxiBot prototype test runs at Frankfurt, towing a Boeing 747 at nearly 30 km/h.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10371498/taxibot-completes-test-runs-in-frankfurt",
+            "title": "TaxiBot completes test runs in Frankfurt"
+          }
+        }
+      ]
+    },
     "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00": {
       "level": 7,
       "explainer": "quantum-compass",
@@ -9561,83 +9356,6 @@
             "url": "https://www.defenceconnect.com.au/joint-capabilities/16441-q-ctrl-delivers-breakthrough-quantum-navigation-trial-with-royal-australian-navy",
             "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
           }
-        }
-      ]
-    },
-    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
-      "level": 6,
-      "explainer": "humanoid-robots",
-      "explainer_text": {
-        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
-        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
-      },
-      "description": [
-        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
-        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
-        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1968-01",
-          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
-            "title": "Zero moment point"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
-            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1993",
-          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
-          "confidence": "low",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996-12",
-          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
-        },
-        {
-          "year": 2025,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
         }
       ]
     }
