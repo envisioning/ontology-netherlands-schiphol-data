@@ -2523,6 +2523,19 @@
       ],
       "min_verified_signals": 3,
       "max_signal_age_days": 365,
+      "current_answer": "Schiphol carried 68.8 million travellers on 477,552 flights in 2025 and Q3 2026 saw more passengers on fewer flights, but the larger-aircraft assumption is weakening as KLM picks smaller Embraer E195-E2s, Lufthansa shifts short-haul routes to A220s, and Boeing 777X deliveries slip past 2027. Until 2028 building contracts take effect, growth must rely on higher load factors and offloading holiday traffic to Lelystad rather than fleet upgauging alone.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261105-klm-smaller-aircraft",
+        "sig-20261221-b777x-later",
+        "sig-20261223-lufthansa-fleet",
+        "sig-20261112-cbs-more-per-flight"
+      ],
+      "flip_conditions": [
+        "KLM and major visiting carriers accelerate A321neo and widebody deliveries into Schiphol, lifting average seats per flight above 2025 levels.",
+        "The Council of State approves Lelystad Airport's nature permit in 2027, freeing Schiphol slots for larger intercontinental aircraft."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2535,6 +2548,18 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "The 478,000-flight limit faces dual legal challenges, with 27 parties appealing the decree to the Council of State and the Court of Appeal ruling on 30 March 2027 on whether the State protects neighbours adequately. An adverse ruling would force the State to tighten operating rules mid-year, disrupting slot allocation, airport charges, and capital planning while looser housing boundaries add long-term noise pressure.",
+      "confidence": "low",
+      "supporting_signal_ids": [
+        "sig-20261222-noise-appeal-ruling",
+        "sig-20261214-appeals-against-limit",
+        "sig-20261005-homes-closer"
+      ],
+      "flip_conditions": [
+        "The Court of Appeal upholds the State's November 2026 operating rules on 30 March 2027 as sufficient protection for residents.",
+        "The Council of State dismisses the 27 appeals against the 478,000-flight decree without requiring a lower cap or interim noise freeze."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2547,6 +2572,19 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Annual capex has exceeded 1.05 billion euros in both 2024 and 2025, yet ending the charge discount in March 2028 collides with weaker airline profits, high jet fuel prices, and the distance-based Dutch flight tax starting 1 January 2027. With a third of Dutch holidaymakers already departing from Belgium or Germany over price, funding the build depends on whether ConnectNL cuts other regulatory costs or forces capex re-sequencing.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261215-flight-tax",
+        "sig-20261219-holiday-from-abroad",
+        "sig-20261208-airline-profits",
+        "sig-20261202-connectnl-costs"
+      ],
+      "flip_conditions": [
+        "The ConnectNL agenda lowers Dutch aviation taxes or regulatory costs enough to offset the end of Schiphol's charge discount in April 2028.",
+        "Jet fuel prices fall back to pre-disruption levels and airline profitability recovers toward 2025 levels, easing resistance to higher tariffs."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2559,6 +2597,18 @@
       ],
       "min_verified_signals": 2,
       "max_signal_age_days": 365,
+      "current_answer": "Neither regional airport offers immediate relief: Lelystad's nature permit awaits the 21 January 2027 Council of State hearing, pushing any holiday-flight offload toward autumn 2027 at earliest, while Limburg rejected a larger Schiphol stake in loss-making Maastricht Airport. With China-to-Europe e-commerce air cargo nearly halving under the EU parcel fee, Maastricht's overflow case now depends on specialized cargo rather than bulk parcel volume.",
+      "confidence": "high",
+      "supporting_signal_ids": [
+        "sig-20261217-lelystad-hearing",
+        "sig-20261211-limburg-votes-no",
+        "sig-20261223-china-parcels"
+      ],
+      "flip_conditions": [
+        "The Council of State clears Lelystad Airport's nature permit promptly after the 21 January 2027 hearing, enabling autumn 2027 holiday schedules.",
+        "Schiphol and the province of Limburg renegotiate a governance and financing deal for Maastricht Airport that wins a provincial majority."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     },
     {
@@ -2571,176 +2621,129 @@
       ],
       "min_verified_signals": 3,
       "max_signal_age_days": 365,
+      "current_answer": "Operations enter 2027 under compound strain: KLM terminated cabin crew, cargo pilot, and Cityhopper labour deals from 1 March, EU EES border checks threaten peak queues under Marechaussee control, and handler consolidation requires Dnata alone to hire 600 staff alongside recent supplier cyber and GPS-jamming shocks. A slightly softer Dutch labour market helps hiring, but Schiphol's 65.2 percent on-time rate leaves thin operational buffers.",
+      "confidence": "medium",
+      "supporting_signal_ids": [
+        "sig-20261223-klm-ends-agreements",
+        "sig-20261218-ees-queues",
+        "sig-20261203-dnata-hires",
+        "sig-20261203-supplier-hacked"
+      ],
+      "flip_conditions": [
+        "KLM and its unions sign multi-year collective labour agreements before 1 March 2027, removing spring strike risk ahead of Pier A's opening.",
+        "The European Commission grants EES pause flexibility or Marechaussee staffing eliminates peak arrival border queues in 2027."
+      ],
+      "updated_at": "2026-12-26",
       "visibility": "public"
     }
   ],
   "measures": [
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Schiphol per year",
-      "value": 71.7,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.51,
       "status": "actual",
-      "unit": "million",
-      "node_id": "ams",
-      "as_of": "2019-12-31",
-      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2010-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Schiphol per year",
-      "value": 20.9,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.52,
       "status": "actual",
-      "unit": "million",
-      "node_id": "ams",
-      "as_of": "2020-12-31",
-      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2011-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Schiphol per year",
-      "value": 25.5,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.48,
       "status": "actual",
-      "unit": "million",
-      "node_id": "ams",
-      "as_of": "2021-12-31",
-      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2012-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Schiphol per year",
-      "value": 52.5,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.53,
       "status": "actual",
-      "unit": "million",
-      "node_id": "ams",
-      "as_of": "2022-12-31",
-      "source": "https://news.schiphol.com/double-the-number-of-travellers-at-schiphol-in-2022/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2013-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Schiphol per year",
-      "value": 61.7,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.63,
       "status": "actual",
-      "unit": "million",
-      "node_id": "ams",
-      "as_of": "2023-12-31",
-      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2014-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Schiphol per year",
-      "value": 66.8,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.62,
       "status": "actual",
-      "unit": "million",
-      "node_id": "ams",
-      "as_of": "2024-12-31",
-      "source": "https://news.schiphol.com/66-million-in-2024-number-of-travellers-at-schiphol-continues-to-increase/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2015-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "passengers",
-      "label": "Travellers",
-      "group": "Travellers at Schiphol per year",
-      "value": 68.8,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.66,
       "status": "actual",
-      "unit": "million",
-      "node_id": "ams",
-      "as_of": "2025-12-31",
-      "source": "https://news.schiphol.com/schiphol-connects-the-netherlands-with-301-destinations--68-million-travellers-in-2025/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2016-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "flights",
-      "label": "Flights",
-      "group": "Flights at Schiphol per year",
-      "value": 496826,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.75,
       "status": "actual",
-      "unit": "flights",
-      "node_id": "runways",
-      "as_of": "2019-12-31",
-      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2017-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "flights",
-      "label": "Flights",
-      "group": "Flights at Schiphol per year",
-      "value": 227304,
+      "metric": "cargo",
+      "label": "Cargo",
+      "group": "Air cargo at Schiphol per year",
+      "value": 1.71,
       "status": "actual",
-      "unit": "flights",
-      "node_id": "runways",
-      "as_of": "2020-12-31",
-      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
-      "visibility": "public"
-    },
-    {
-      "metric": "flights",
-      "label": "Flights",
-      "group": "Flights at Schiphol per year",
-      "value": 266967,
-      "status": "actual",
-      "unit": "flights",
-      "node_id": "runways",
-      "as_of": "2021-12-31",
-      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
-      "visibility": "public"
-    },
-    {
-      "metric": "flights",
-      "label": "Flights",
-      "group": "Flights at Schiphol per year",
-      "value": 397646,
-      "status": "actual",
-      "unit": "flights",
-      "node_id": "runways",
-      "as_of": "2022-12-31",
-      "source": "https://news.schiphol.com/double-the-number-of-travellers-at-schiphol-in-2022/",
-      "visibility": "public"
-    },
-    {
-      "metric": "flights",
-      "label": "Flights",
-      "group": "Flights at Schiphol per year",
-      "value": 441963,
-      "status": "actual",
-      "unit": "flights",
-      "node_id": "runways",
-      "as_of": "2023-12-31",
-      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
-      "visibility": "public"
-    },
-    {
-      "metric": "flights",
-      "label": "Flights",
-      "group": "Flights at Schiphol per year",
-      "value": 473814,
-      "status": "actual",
-      "unit": "flights",
-      "node_id": "runways",
-      "as_of": "2024-12-31",
-      "source": "https://news.schiphol.com/66-million-in-2024-number-of-travellers-at-schiphol-continues-to-increase/",
-      "visibility": "public"
-    },
-    {
-      "metric": "flights",
-      "label": "Flights",
-      "group": "Flights at Schiphol per year",
-      "value": 477552,
-      "status": "actual",
-      "unit": "flights",
-      "node_id": "runways",
-      "as_of": "2025-12-31",
-      "source": "https://news.schiphol.com/schiphol-connects-the-netherlands-with-301-destinations--68-million-travellers-in-2025/",
+      "unit": "million tonnes",
+      "node_id": "off-cargo",
+      "as_of": "2018-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
@@ -2828,6 +2831,222 @@
       "visibility": "public"
     },
     {
+      "metric": "border_delay",
+      "label": "Border delay",
+      "group": "Delay caused by border control, last quarter",
+      "value": 8800,
+      "status": "actual",
+      "unit": "minutes",
+      "node_id": "pro-border",
+      "as_of": "2025-12-31",
+      "source": "https://downloads.ctfassets.net/biom0eqyyi6b/24nHSbvoDBB7IVZn8KjNvQ/034b7b7e592b589688510dcf4ceaf781/Schiphol_Group_Annual_Report_2025.pdf",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 386316,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2010-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 420245,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2011-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 423405,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2012-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 425565,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2013-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 438295,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2014-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 450673,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2015-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 478864,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2016-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 496739,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2017-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 499444,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2018-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 496826,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2019-12-31",
+      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 227304,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2020-12-31",
+      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 266967,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2021-12-31",
+      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 397646,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2022-12-31",
+      "source": "https://news.schiphol.com/double-the-number-of-travellers-at-schiphol-in-2022/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 441963,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2023-12-31",
+      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 473814,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2024-12-31",
+      "source": "https://news.schiphol.com/66-million-in-2024-number-of-travellers-at-schiphol-continues-to-increase/",
+      "visibility": "public"
+    },
+    {
+      "metric": "flights",
+      "label": "Flights",
+      "group": "Flights at Schiphol per year",
+      "value": 477552,
+      "status": "actual",
+      "unit": "flights",
+      "node_id": "runways",
+      "as_of": "2025-12-31",
+      "source": "https://news.schiphol.com/schiphol-connects-the-netherlands-with-301-destinations--68-million-travellers-in-2025/",
+      "visibility": "public"
+    },
+    {
+      "metric": "on_time",
+      "label": "On time",
+      "group": "Flights that left on time",
+      "value": 65.2,
+      "status": "actual",
+      "unit": "percent",
+      "node_id": "pro-turnaround",
+      "as_of": "2025-12-31",
+      "source": "https://downloads.ctfassets.net/biom0eqyyi6b/24nHSbvoDBB7IVZn8KjNvQ/034b7b7e592b589688510dcf4ceaf781/Schiphol_Group_Annual_Report_2025.pdf",
+      "visibility": "public"
+    },
+    {
       "metric": "capex",
       "label": "Investment",
       "group": "Investment by the group per year",
@@ -2912,27 +3131,195 @@
       "visibility": "public"
     },
     {
-      "metric": "on_time",
-      "label": "On time",
-      "group": "Flights that left on time",
-      "value": 65.2,
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 45.1,
       "status": "actual",
-      "unit": "percent",
-      "node_id": "pro-turnaround",
-      "as_of": "2025-12-31",
-      "source": "https://downloads.ctfassets.net/biom0eqyyi6b/24nHSbvoDBB7IVZn8KjNvQ/034b7b7e592b589688510dcf4ceaf781/Schiphol_Group_Annual_Report_2025.pdf",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2010-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
       "visibility": "public"
     },
     {
-      "metric": "border_delay",
-      "label": "Border delay",
-      "group": "Delay caused by border control, last quarter",
-      "value": 8800,
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 49.7,
       "status": "actual",
-      "unit": "minutes",
-      "node_id": "pro-border",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2011-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 51,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2012-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 52.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2013-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 54.9,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2014-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 58.2,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2015-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 63.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2016-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 68.4,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2017-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 71,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2018-12-31",
+      "source": "https://opendata.cbs.nl/statline/#/CBS/en/dataset/37478eng/table",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 71.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2019-12-31",
+      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 20.9,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2020-12-31",
+      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 25.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2021-12-31",
+      "source": "https://news.schiphol.com/25-million-travellers-at-schiphol-in-2021/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 52.5,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2022-12-31",
+      "source": "https://news.schiphol.com/double-the-number-of-travellers-at-schiphol-in-2022/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 61.7,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2023-12-31",
+      "source": "https://news.schiphol.com/schiphol-welcomed-617-million-travellers-in-2023/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 66.8,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
+      "as_of": "2024-12-31",
+      "source": "https://news.schiphol.com/66-million-in-2024-number-of-travellers-at-schiphol-continues-to-increase/",
+      "visibility": "public"
+    },
+    {
+      "metric": "passengers",
+      "label": "Travellers",
+      "group": "Travellers at Schiphol per year",
+      "value": 68.8,
+      "status": "actual",
+      "unit": "million",
+      "node_id": "ams",
       "as_of": "2025-12-31",
-      "source": "https://downloads.ctfassets.net/biom0eqyyi6b/24nHSbvoDBB7IVZn8KjNvQ/034b7b7e592b589688510dcf4ceaf781/Schiphol_Group_Annual_Report_2025.pdf",
+      "source": "https://news.schiphol.com/schiphol-connects-the-netherlands-with-301-destinations--68-million-travellers-in-2025/",
       "visibility": "public"
     }
   ],
@@ -5412,7 +5799,7 @@
       "added_at": "2026-12-24"
     }
   ],
-  "built_at": "2026-12-25T21:10:12.380Z",
+  "built_at": "2026-12-26T13:15:19.031Z",
   "implications": [
     {
       "id": "imp-aircraft-shortage-tr-larger",
@@ -5523,6 +5910,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "The new decree was meant to end years of doubt about the number of flights. Six weeks after it started, the number is before the highest court. Slots, charges and building plans all use this number.",
+      "belief_delta": "Before this signal, the 478,000-flight decree was meant to settle years of capacity uncertainty; now 27 Council of State appeals reopen the baseline number behind slots, tariffs, and building plans.",
       "changes": [
         {
           "node_id": "ctx-lvb",
@@ -5567,6 +5955,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "The master plan sees a need for more gates for the largest aircraft. This large new aircraft comes later, so those gates can come later in the order of work.",
+      "belief_delta": "Before this signal, Schiphol's master plan assumed steady arrival of next-generation large widebodies; now another Boeing 777X slip past 2027 weakens near-term seat growth per flight and pushes back largest-gate urgency.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -5685,6 +6074,7 @@
       ],
       "direction": "threat",
       "impact_summary": "The cargo goal is 2 million tonnes by 2035, against 1.43 million in 2025. A kind of cargo that filled many freighters halved. Schiphol lost only 1.4 percent in November, so it leans on other goods. That is an argument for quality and not for volume, also in Maastricht.",
+      "belief_delta": "Before this signal, cross-border e-commerce looked like a reliable volume engine toward Schiphol's 2 million tonne cargo goal; now the EU's 3 euro parcel fee nearly halved China web cargo and shifts the strategy toward higher-value freight.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -5942,6 +6332,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A transfer fails when the border takes longer than the time between two flights. In August the airport reported waits of one to two hours on arrival. The airport sends extra staff, but the check itself is work of the Marechaussee.",
+      "belief_delta": "Before this signal, border waits were framed as an early rollout glitch; now industry calls for a pause right confirm EES biometric checks are a structural transfer-window bottleneck beyond Schiphol's direct control.",
       "changes": [
         {
           "node_id": "pro-border",
@@ -6004,6 +6395,7 @@
       ],
       "direction": "threat",
       "impact_summary": "Airlines at Schiphol need this fuel in 2030 and it has no factory yet. Money for the higher price of fuel does not help when there is no fuel to buy.",
+      "belief_delta": "Before this signal, sustainable fuel risk centered on price premiums; now zero final investment decisions across 50 European e-SAF projects reveals a physical supply gap heading toward the 2030 mandate.",
       "time_horizon": "3-5y",
       "confidence": "medium",
       "status": "accepted"
@@ -6101,6 +6493,7 @@
       ],
       "direction": "threat",
       "impact_summary": "The jump is at the middle distances, such as holidays outside Europe. Those trips also leave from Belgium and Germany. The discount of the airport on its charges works against it, and ends on 31 March 2028.",
+      "belief_delta": "Before this signal, Dutch ticket taxes trailed long-haul cost debates; now the Senate's distance-based jump from 1 January 2027 widens the gap with Belgium's 7 euro tax and complicates ending Schiphol's charge discount in 2028.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -6304,6 +6697,7 @@
       ],
       "direction": "threat",
       "impact_summary": "These travellers pay no charge, no parking and no shop at Schiphol. It is a survey by a seller of holidays, so the size is uncertain. The reason is not: price.",
+      "belief_delta": "Before this signal, cross-border leakage of Dutch leisure flyers was treated as a secondary risk; now a third of holidaymakers choosing Belgian or German airports on price shows tariff headroom is already constrained.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -6373,6 +6767,7 @@
       ],
       "direction": "threat",
       "impact_summary": "A conflict at the home airline becomes a problem of the terminal within hours. The date falls before the May holidays and the opening of Pier A.",
+      "belief_delta": "Before this signal, labour risk at Schiphol centered on ground-handler recruiting; now KLM's termination of three union agreements from 1 March makes home-carrier strike disruption the sharpest pre-summer threat.",
       "time_horizon": "0-12m",
       "confidence": "medium",
       "status": "accepted"
@@ -6490,6 +6885,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "Holiday flights at Lelystad would leave room at Schiphol for the hub. Airlines plan their seasons ahead, so each month without a permit can move the first one.",
+      "belief_delta": "Before this signal, Lelystad's permit decision had a 17 December deadline; now deferring to a 21 January 2027 hearing pushes airline seasonal planning deeper into uncertainty and delays Schiphol slot relief.",
       "changes": [
         {
           "node_id": "lelystad",
@@ -6558,6 +6954,7 @@
       ],
       "direction": "operational_shift",
       "impact_summary": "Two hub airlines make the same move within two months: smaller aircraft at lower cost to feed the long flights. For Schiphol that makes the choice of KLM look less like an exception.",
+      "belief_delta": "Before this signal, KLM's pivot to smaller European aircraft looked like an isolated carrier choice; now Lufthansa's parallel shift confirms that European hub airlines are downsizing short-haul feeders rather than upgauging.",
       "time_horizon": "3-5y",
       "confidence": "medium",
       "status": "accepted"
@@ -6685,6 +7082,7 @@
       ],
       "direction": "compliance_risk",
       "impact_summary": "The State says the rules of November 2026 already answer the ruling of 2024. If the court disagrees, the State has to change the rules, and the airport gets a new set in the middle of its operating year.",
+      "belief_delta": "Before this signal, November's flight-limit decree was expected to stabilize operating rules for 2027; now the 30 March 2027 appeal ruling puts mid-year rule changes back on the table.",
       "changes": [
         {
           "node_id": "cap-noise",
@@ -6754,6 +7152,7 @@
       ],
       "direction": "opportunity",
       "impact_summary": "The fund for sustainable fuel of the airport and the ministry starts in 2027. The review decides which litres count, so it also decides what the fund should pay for.",
+      "belief_delta": "Before this signal, ReFuelEU compliance looked locked into rigid step-ups; now Brussels' consultation opening smoother annual trajectories directly shapes what the 2027 Dutch SAF fund should subsidize.",
       "time_horizon": "1-3y",
       "confidence": "medium",
       "status": "accepted"
@@ -6871,7 +7270,7 @@
   "audit": [],
   "gaps": {
     "org_id": "org:netherlands-schiphol",
-    "checked_at": "2026-12-25T21:10:12.363Z",
+    "checked_at": "2026-12-26T13:15:18.960Z",
     "gaps": [
       {
         "kind": "unreviewed_hypothesis_challenge",
@@ -6972,8 +7371,14 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "passengers",
-        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "cargo",
+        "message": "Measure 'Cargo' (cargo) is stale (> 14 days since 2025-12-31)."
+      },
+      {
+        "kind": "stale_measure",
+        "severity": "medium",
+        "entity_id": "border_delay",
+        "message": "Measure 'Border delay' (border_delay) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
@@ -6984,8 +7389,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "cargo",
-        "message": "Measure 'Cargo' (cargo) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "on_time",
+        "message": "Measure 'On time' (on_time) is stale (> 14 days since 2025-12-31)."
       },
       {
         "kind": "stale_measure",
@@ -6996,14 +7401,8 @@
       {
         "kind": "stale_measure",
         "severity": "medium",
-        "entity_id": "on_time",
-        "message": "Measure 'On time' (on_time) is stale (> 14 days since 2025-12-31)."
-      },
-      {
-        "kind": "stale_measure",
-        "severity": "medium",
-        "entity_id": "border_delay",
-        "message": "Measure 'Border delay' (border_delay) is stale (> 14 days since 2025-12-31)."
+        "entity_id": "passengers",
+        "message": "Measure 'Travellers' (passengers) is stale (> 14 days since 2025-12-31)."
       }
     ]
   },
@@ -7013,6 +7412,138 @@
   },
   "edition": "public",
   "research": {
+    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
+      "level": 8,
+      "explainer": "robotic-electronic-skins-e-skins",
+      "explainer_text": {
+        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
+        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
+      },
+      "description": [
+        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
+        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
+        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19890016073",
+            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-06",
+          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
+            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-10",
+          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
+            "title": "New Collaborative Robot APAS assistant from BOSCH"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Researchers are developing new prosthetic skins and limbs that restore not just movement, but touch as well.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-291"
+        },
+        {
+          "year": 2021,
+          "statement": "Touch-Sensitive Materials",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-225"
+        },
+        {
+          "year": 2022,
+          "statement": "China’s Southeast University developed a material that can respond to pressure or stretching, through liquid metal circuits and liquid crystal elastomers.",
+          "verdict": "faded",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-259"
+        }
+      ]
+    },
+    "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
+      "level": 8,
+      "explainer": "airline-disruption-recovery-ai",
+      "explainer_text": {
+        "headline": "AI tests many recovery plans at once, within limits such as crew duty times and airport availability.",
+        "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
+      },
+      "description": [
+        "Airline disruption recovery AI addresses the complex challenge of managing irregular operations (IRROPS) in commercial aviation. When flights are disrupted by weather, mechanical issues, or other factors, AI systems use advanced optimization and machine learning to coordinate aircraft repositioning, crew reassignments, and passenger rebookings. These systems navigate regulatory constraints like crew duty times and airport availability, processing vast operational data to generate recovery scenarios rapidly.",
+        "The aviation industry incurs significant financial losses annually due to IRROPS. Traditional manual recovery processes are often suboptimal due to time pressure and cognitive load. AI optimization engines evaluate numerous recovery paths simultaneously, minimizing total disruption by considering factors such as positioning costs, crew legality, and passenger itinerary value. Early deployments show AI-assisted recovery can reduce disruption duration by identifying feasible solutions in seconds.",
+        "Major carriers are integrating AI-powered IRROPS tools as decision-support systems, combining algorithmic speed with human oversight. These systems are increasingly incorporating predictive capabilities to anticipate disruptions proactively. As airline networks grow, efficient disruption recovery becomes a competitive differentiator, aligning with industry trends toward data-driven operations."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1984-02",
+          "event": "Teodorović and Guberinić published an optimal dispatching strategy for an airline network after a schedule perturbation. It formulates aircraft-only disruption recovery.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/eee/ejores/v15y1984i2p178-182.html",
+            "title": "Optimal dispatching strategy on an airline network after a schedule perturbation"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1990-08",
+          "event": "Teodorović and Stojković published a heuristic that rebuilds the daily airline schedule when aircraft leave service. It minimizes cancelled flights, then total passenger delay. The authors tested it on numerical examples.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://iaorifors.com/paper/3652",
+            "title": "Model for operational daily airline scheduling"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "1992-08",
+          "event": "United Airlines put its System Operations Advisor into live use in its operations control center in August 1992. It supports flight delay and cancellation decisions and aircraft swaps using network models. It saved over 27,000 delay minutes from October 1993 to March 1994.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ideas.repec.org/a/inm/orinte/v26y1996i2p50-58.html",
+            "title": "System Operations Advisor: A Real-Time Decision Support System for Managing Airline Operations at United Airlines"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2001-06",
+          "event": "Continental Airlines used CrewSolver, an optimization crew-recovery system that CALEB Technologies built, in live operations. It handled the June 2001 Houston flood and later the 11 September 2001 attacks. CALEB's patent was filed in July 1999 (US6408276).",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.eurekalert.org/news-releases/485209",
+            "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
+          }
+        }
+      ]
+    },
     "tech:information-operations-cognitive-security-platforms-bad67245-7652-41ff-89f3-0e055845f193": {
       "level": 5,
       "explainer": "information-operations-cognitive-security-platforms",
@@ -7736,6 +8267,18 @@
             "title": "The Future Is Now"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2018,
+          "statement": "Self-Healing System Technology: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Self-Healing System Technology",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2018-020"
+        }
       ]
     },
     "tech:containerized-solar-mini-grid-systems-f18a0bc1-72e0-4a50-b1fe-fd0f3e56953a": {
@@ -7780,6 +8323,28 @@
             "url": "http://www.pv-magazine.com/2017/10/26/redavia-completes-solar-minigrids-in-tanzania/",
             "title": "Redavia completes solar minigrids in Tanzania"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2012,
+          "statement": "Village-scale DC grids provide power for lighting and cell phones.",
+          "verdict": null,
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2012-001"
+        },
+        {
+          "year": 2012,
+          "statement": "Solar microgrids expand to another 40 Indian villages in 2012 (Mera Gao).",
+          "verdict": "hit",
+          "about": {
+            "title": "Solar Microgrids",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2012-001"
         }
       ]
     },
@@ -7933,6 +8498,135 @@
             "title": "PointPredictive launches Synthetic ID Alert to stop growing fraud concern for lenders"
           }
         }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "JPMorgan Chase spent $100 million to develop anti-fraud systems for consumer payments, which has paid off—its AI systems reduced fraud by 14% from 2017 to 2021.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-313"
+        },
+        {
+          "year": 2024,
+          "statement": "Financial institutions are increasingly utilizing AI to detect and reduce fraud.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-091"
+        },
+        {
+          "year": 2025,
+          "statement": "The battle against financial fraud has entered a new era, with AI emerging as both protector and threat.",
+          "verdict": null,
+          "about": {
+            "title": "Mitigating Fraud",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-104"
+        },
+        {
+          "year": 2025,
+          "statement": "Fraud mitigation in insurance is evolving rapidly, with AI and machine learning at the forefront.",
+          "verdict": null,
+          "about": {
+            "title": "Fraud Mitigation",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-587"
+        }
+      ]
+    },
+    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
+      "level": 8,
+      "explainer": "active-industrial-exoskeletons",
+      "explainer_text": {
+        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
+        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
+      },
+      "description": [
+        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
+        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
+        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
+      ],
+      "history": [
+        {
+          "level": 3,
+          "reached_on": "1969",
+          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
+          "confidence": "low",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Hardiman",
+            "title": "Hardiman"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1989",
+          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19900019738",
+            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2010-01-28",
+          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
+          "confidence": "low",
+          "source": {
+            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
+            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2014-08",
+          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
+            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-09-30",
+          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://cyberdyne.jp/en/?p=22600",
+            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Superhuman Abilities",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
+        },
+        {
+          "year": 2024,
+          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
+          "verdict": null,
+          "about": {
+            "title": "Superhuman Abilities",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
+        }
       ]
     },
     "tech:active-noise-cancellation-for-buildings-521d14bd-41d5-4cc7-b096-81f99f2992b2": {
@@ -7977,6 +8671,268 @@
             "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7347542/",
             "title": "Active control of broadband sound through the open aperture of a full-sized domestic window"
           }
+        }
+      ]
+    },
+    "tech:airport-robotics-turnaround-automation-d88dc07d-34cc-4aac-b07b-1b28c413fa33": {
+      "level": 6,
+      "explainer": "airport-robotics-turnaround-automation",
+      "explainer_text": {
+        "headline": "Robots can inspect, clean and load one aircraft at the same time.",
+        "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
+      },
+      "description": [
+        "Airport turnaround operations, the critical process of servicing an aircraft between flights, are traditionally labor-intensive and time-sensitive. Manual tasks like baggage loading, cabin cleaning, and aircraft inspection are prone to delays and safety risks. Robotics and automation, including autonomous mobile robots, robotic arms, and inspection drones, are being introduced to enhance efficiency and safety. These systems utilize computer vision and machine learning to perform tasks with greater consistency and speed.",
+        "The economic pressure to minimize aircraft ground time is a key driver for automation. Faster turnarounds directly impact airline profitability by reducing lost revenue and cascading delays. Robotics enable parallel task execution, such as simultaneous cabin cleaning and cargo loading, compressing turnaround windows. Automation also addresses labor shortages in ground handling by taking over strenuous tasks, allowing human staff to focus on supervision and complex problem-solving, thereby improving safety and job satisfaction.",
+        "Early deployments are evident in major airports with autonomous cleaning machines and semi-automated baggage systems. Pilots of robotic tugs for precise aircraft positioning and experiments with automated cargo handling are underway. The trend points towards integrated ground support systems that communicate autonomously, optimizing operations and increasing gate utilization. This shift represents a move towards data-driven, unified airport management, essential for handling growing passenger volumes."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1985-03-29",
+          "event": "Sumitomo Heavy Industries filed the priority application for an aircraft washing apparatus with motorised washing carriages that follow the aircraft contour and operate fully automatically under computer control (US4668301, published 1987).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4668301A/en",
+            "title": "US4668301A - Method of and apparatus for washing aircraft"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1994-03",
+          "event": "Siegel (Carnegie Mellon) reported the ANDI mobile robot, designed and built to deploy eddy-current probes for aircraft inspection, and its performance testing.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19940026067",
+            "title": "Automation for nondestructive inspection of aircraft"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1994-06",
+          "event": "Carnegie Mellon built the ANDI prototype for aircraft skin inspection (surface-walking robot with eddy-current sensor and controlling PC) and tested it in the lab on a simulated aircraft panel.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://rosap.ntl.bts.gov/view/dot/93481",
+            "title": "Development of an Automated Nondestructive Inspection (ANDI) System for Commercial Aircraft: Phase I"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2004",
+          "event": "Grenzebach Onero installed a robotic baggage loading system at Zurich Airport for a 12-month field trial; the test showed better load efficiency, less bag damage and fewer misloads.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.airport-technology.com/projects/zurich/",
+            "title": "Zurich International Airport (ZRH/LSZH) - Airport Technology"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-03",
+          "event": "IAI, TLD, Airbus and Lufthansa LEOS ran final TaxiBot prototype test runs at Frankfurt, towing a Boeing 747 at nearly 30 km/h.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.aviationpros.com/home/news/10371498/taxibot-completes-test-runs-in-frankfurt",
+            "title": "TaxiBot completes test runs in Frankfurt"
+          }
+        }
+      ]
+    },
+    "tech:autonomous-vehicle-b92ae431-6af3-4884-b6bd-e1725837ad50": {
+      "level": 9,
+      "explainer": "autonomous-vehicle",
+      "explainer_text": {
+        "headline": "Sensor data is fused into one model of the road, and software plans the driving from it.",
+        "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
+      },
+      "description": [
+        "Autonomous vehicles integrate multi-modal sensing—cameras, radar, and often LiDAR—with real-time perception, prediction, and motion-planning software to drive safely in complex traffic environments. Capabilities are categorized from driver-assistance (SAE Level 2) to fully driverless operation within defined areas (Level 4) or everywhere (Level 5).",
+        "Commercial driverless robotaxi services now complete hundreds of thousands of paid weekly trips in several cities, alongside growing deployments in highway freight, mining haulage, last-mile delivery pods, and campus or resort shuttles.",
+        "Broad geographic expansion remains constrained by long-tail traffic edge cases, adverse weather sensing, regulatory fragmentation across jurisdictions, infrastructure mapping, and the capital cost of fleet operations."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1968",
+          "event": "John McCarthy at Stanford AI Project wrote an essay on computer-controlled cars that drive from the same television-camera input a human driver uses.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www-formal.stanford.edu/jmc/progress/cars/cars.html",
+            "title": "Computer Controlled Cars"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1977",
+          "event": "Tsukuba Mechanical Engineering Laboratory built a car that drove without road wires, using TV cameras, at up to 30 km/h on a test track.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/History_of_self-driving_cars",
+            "title": "History of self-driving cars"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1979",
+          "event": "Moravec's Stanford Cart worked as a complete lab system: a sliding TV camera for stereo views, a radio link to a mainframe computer, and 3D obstacle mapping. It crossed a chair-filled room on its own in about five hours.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://frc.ri.cmu.edu/~hpm/project.archive/robot.papers/2002/Commercial/1979.MRL.html",
+            "title": "Stanford Cart in 1979"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "1987",
+          "event": "Dickmanns' camera-guided VaMoRs van drove itself on roads at up to 96 km/h (first self-drive in 1986 on Bavarian streets with no other traffic).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Ernst_Dickmanns",
+            "title": "Ernst Dickmanns"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1994-10",
+          "event": "Prometheus vehicles VaMP and VITA-2 drove more than 1,000 km on Autoroute 1 near Paris Charles-de-Gaulle in heavy traffic at up to 130 km/h, with guests on board.",
+          "confidence": "high",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Ernst_Dickmanns",
+            "title": "Ernst Dickmanns"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2005",
+          "event": "Komatsu began an autonomous haulage system (AHS) trial at Codelco's copper mine in Chile.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
+            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
+          }
+        },
+        {
+          "level": 9,
+          "reached_on": "2025-10",
+          "event": "Several suppliers run routine driverless service. Baidu Apollo Go reached about 250,000 rides a week by 31 October 2025. Waymo reported about 500,000 paid rides a week in 2026.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.vcpost.com/articles/129928/20251103/baidu-matches-waymo-250000-weekly-robotaxi-rides-china-us-tech-rivalry-heats.htm",
+            "title": "Baidu Matches Waymo With 250,000 Weekly Robotaxi Rides as China-US Tech Rivalry Heats Up"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2010,
+          "statement": "Autonomous Vehicles: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-007"
+        },
+        {
+          "year": 2011,
+          "statement": "Self-driving vehicles becomes mainstream around 2025",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-069"
+        },
+        {
+          "year": 2012,
+          "statement": "Self-driving vehicles becomes mainstream around 2019",
+          "verdict": "miss",
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2012-050"
+        },
+        {
+          "year": 2012,
+          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-007"
+        },
+        {
+          "year": 2013,
+          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-012"
+        },
+        {
+          "year": 2014,
+          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2014-020"
+        },
+        {
+          "year": 2015,
+          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2015-023"
+        },
+        {
+          "year": 2016,
+          "statement": "Autonomous Vehicles: peak, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2016-028"
+        },
+        {
+          "year": 2017,
+          "statement": "Autonomous Vehicles: phase not stated, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-023"
+        },
+        {
+          "year": 2018,
+          "statement": "Self-Driving Vehicle reaches widespread global use around 2033",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-125"
+        },
+        {
+          "year": 2026,
+          "statement": "Robotaxis Could Generate ~$34 Trillion In Enterprise Value By 2030",
+          "verdict": null,
+          "about": {
+            "title": "Autonomous Vehicles",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2026-019"
         }
       ]
     },
@@ -8042,6 +8998,78 @@
             "url": "https://www.biometricupdate.com/202303/rebounding-air-passenger-numbers-drive-biometric-gate-and-digital-id-app-expansions",
             "title": "Rebounding air passenger numbers drive biometric gate and digital ID app expansions"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 1997,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1997-002"
+        },
+        {
+          "year": 1998,
+          "statement": "Biometrics: innovation trigger",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1998-003"
+        },
+        {
+          "year": 1999,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-1999-006"
+        },
+        {
+          "year": 2000,
+          "statement": "Biometrics: innovation trigger, plateau in 2-5 years",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2000-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Personal digital assistants (PDAs) and cell phones are becoming our portal to the world, our transaction devices, our ID and maybe one day our passport.",
+          "verdict": null,
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2001-005"
+        },
+        {
+          "year": 2001,
+          "statement": "Consumers with PDAs and cell phones are likely to use biometrics in two to three years (Visionics, a face recognition company).",
+          "verdict": "miss",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-quoted-2001-002"
+        },
+        {
+          "year": 2002,
+          "statement": "Biometrics: peak, plateau in 5-10 years",
+          "verdict": "partial",
+          "about": {
+            "title": "Biometrics",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2002-006"
         }
       ]
     },
@@ -8189,6 +9217,143 @@
         }
       ]
     },
+    "tech:evtol-aircraft-f421f293-847f-48fa-9718-be0ce9f78189": {
+      "level": 7,
+      "explainer": "evtol-aircraft",
+      "explainer_text": {
+        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
+        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
+      },
+      "description": [
+        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
+        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
+        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2008-07",
+          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20080021214",
+            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-09-13",
+          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20110011311",
+            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2011-06",
+          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
+            "title": "AgustaWestland Unveils Revolutionary Project Zero"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-10",
+          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
+            "title": "Manned first flight writes aviation history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-07-14",
+          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
+          "confidence": "low",
+          "source": {
+            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
+            "title": "EHang Holds AAV Sightseeing Flight Trial"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Flying Taxis",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
+        },
+        {
+          "year": 2020,
+          "statement": "The first flying taxi stations are opening in 2020.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
+        },
+        {
+          "year": 2021,
+          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
+        },
+        {
+          "year": 2022,
+          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
+        },
+        {
+          "year": 2023,
+          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
+        },
+        {
+          "year": 2024,
+          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
+        },
+        {
+          "year": 2025,
+          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
+        }
+      ]
+    },
     "tech:green-hydrogen-production-51d9de49-6fd7-45a8-ade6-230f8277a5c1": {
       "level": 7,
       "explainer": "green-hydrogen-production",
@@ -8251,6 +9416,18 @@
             "url": "https://www.cnnbrasil.com.br/infra/white-martins-lanca-primeira-planta-de-hidrogenio-verde-do-sudeste/",
             "title": "White Martins lança primeira planta de hidrogênio verde do Sudeste"
           }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2021,
+          "statement": "Hydrogen has always been an intriguing possible replacement for fossil fuels.",
+          "verdict": "miss",
+          "about": {
+            "title": "Green hydrogen",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/mit-tr-10-breakthrough-2021-006"
         }
       ]
     },
@@ -8568,6 +9745,220 @@
         }
       ]
     },
+    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
+      "level": 6,
+      "explainer": "humanoid-robots",
+      "explainer_text": {
+        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
+        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
+      },
+      "description": [
+        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
+        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
+        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1968-01",
+          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
+            "title": "Zero moment point"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1969",
+          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
+            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "1993",
+          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
+          "confidence": "low",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "1996-12",
+          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://global.honda/en/ASIMO/history/",
+            "title": "History of Robotics Development"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2024,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
+        },
+        {
+          "year": 2025,
+          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
+          "verdict": null,
+          "about": {
+            "title": "Humanoid Working Robots",
+            "relation": "same"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
+        }
+      ]
+    },
+    "tech:evtol-aircraft-flying-cars-6bb9110e-321e-4c90-85cc-d9bad677a284": {
+      "level": 7,
+      "explainer": "evtol-aircraft",
+      "explainer_text": {
+        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
+        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
+      },
+      "description": [
+        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
+        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
+        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "2008-07",
+          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
+          "confidence": "low",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20080021214",
+            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "2010-09-13",
+          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/20110011311",
+            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2011-06",
+          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
+            "title": "AgustaWestland Unveils Revolutionary Project Zero"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2011-10",
+          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
+            "title": "Manned first flight writes aviation history"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2020-07-14",
+          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
+          "confidence": "low",
+          "source": {
+            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
+            "title": "EHang Holds AAV Sightseeing Flight Trial"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2019,
+          "statement": "Flying Taxis",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
+        },
+        {
+          "year": 2020,
+          "statement": "The first flying taxi stations are opening in 2020.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
+        },
+        {
+          "year": 2021,
+          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
+        },
+        {
+          "year": 2022,
+          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
+        },
+        {
+          "year": 2023,
+          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
+        },
+        {
+          "year": 2024,
+          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
+        },
+        {
+          "year": 2025,
+          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
+          "verdict": null,
+          "about": {
+            "title": "Flying Taxis",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
+        }
+      ]
+    },
     "tech:post-quantum-cryptography-pqc-bb2f7caf-9362-4b1c-884f-68970a7b0757": {
       "level": 9,
       "explainer": "post-quantum-cryptography",
@@ -8725,6 +10116,113 @@
         }
       ]
     },
+    "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00": {
+      "level": 7,
+      "explainer": "quantum-compass",
+      "explainer_text": {
+        "headline": "A quantum compass reads movement from changes in atoms, so it needs no satellite signal.",
+        "caption": "It can work underground or underwater, but size, cost and the need for vacuum and extreme cold still limit its use."
+      },
+      "description": [
+        "The quantum compass is also called a quantum gyroscope or quantum inertial navigation system. It uses quantum sensors, typically based on ultra-cold atoms or atomic interferometry, to measure position, orientation and motion. The sensors exploit atomic properties to detect changes in magnetic fields, gravitational fields or rotation. The device measures minute changes in atomic states caused by movement to determine orientation and position. Quantum sensors can measure these quantities with precision far exceeding classical sensors. Quantum navigation works without relying on external signals like GPS.",
+        "GPS is vulnerable to jamming, unavailable indoors and underground, and depends on satellite infrastructure. In cities, urban canyons, underground environments and interference degrade satellite positioning. A quantum compass is valuable in deep urban centres, tunnels and underwater. It could enable navigation for autonomous vehicles, submarines and aircraft.",
+        "As of 2026, research institutions and companies are developing quantum navigation sensors, and systems are being demonstrated in laboratory and limited field tests. Size, cost and environmental sensitivity remain challenges, including vacuum and ultra-cold needs and integration complexity. Quantum compasses could become practical alternatives or supplements to GPS as sensors become compact."
+      ],
+      "history": [
+        {
+          "level": 1,
+          "reached_on": "1979-04-23",
+          "event": "Werner, Staudenmann and Colella observed the effect of Earth's rotation on the quantum-mechanical phase of the neutron in a neutron interferometer.",
+          "confidence": "high",
+          "source": {
+            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.42.1103",
+            "title": "Effect of Earth's Rotation on the Quantum Mechanical Phase of the Neutron"
+          }
+        },
+        {
+          "level": 2,
+          "reached_on": "1989-08",
+          "event": "John Clauser proposed ultra-sensitive inertial sensors (gyroscopes, accelerometers) based on low-velocity neutral-atom matter-wave interferometry.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19900010661",
+            "title": "Ultra-sensitive inertial sensors via neutral-atom interferometry"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1991-07-08",
+          "event": "Riehle et al. measured Sagnac rotation shifts in a calcium atomic-beam Ramsey interferometer, the first atom-interferometer rotation sensing experiment.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.osti.gov/biblio/5467850-optical-ramsey-spectroscopy-rotating-frame-sagnac-effect-matter-wave-interferometer",
+            "title": "Optical Ramsey spectroscopy in a rotating frame: Sagnac effect in a matter-wave interferometer"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2018-11-09",
+          "event": "Imperial College London and M Squared announced the UK's first transportable, standalone quantum accelerometer for navigation.",
+          "confidence": "low",
+          "source": {
+            "url": "https://www.imperial.ac.uk/news/188973/quantum-compass-could-allow-navigation-without/",
+            "title": "Quantum 'compass' could allow navigation without relying on satellites"
+          }
+        },
+        {
+          "level": 5,
+          "reached_on": "2023-05-26",
+          "event": "Imperial College London sailed a prototype ultracold-atom quantum accelerometer in a Qinetiq NavyPOD aboard the Royal Navy research ship XV Patrick Blackett.",
+          "confidence": "high",
+          "source": {
+            "url": "https://www.imperial.ac.uk/news/245114/quantum-sensor-future-navigation-system-tested/",
+            "title": "Quantum sensor for a future navigation system tested aboard Royal Navy ship"
+          }
+        },
+        {
+          "level": 6,
+          "reached_on": "2024-05",
+          "event": "Infleqtion flew a Bose-Einstein-condensate quantum navigation rig aboard a BAe 146 test aircraft, a proof-of-principle GPS-free flight.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://spectrum.ieee.org/amp/accelerometer-quantum-bose-einstein-2668431019",
+            "title": "Quantum accelerometer flight trial (IEEE Spectrum)"
+          }
+        },
+        {
+          "level": 7,
+          "reached_on": "2025-07-16",
+          "event": "Q-CTRL ran its quantum dual gravimeter for GPS-denied navigation aboard the Royal Australian Navy vessel MV Sycamore; it ran without human intervention for over 144 hours.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://www.defenceconnect.com.au/joint-capabilities/16441-q-ctrl-delivers-breakthrough-quantum-navigation-trial-with-royal-australian-navy",
+            "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2023,
+          "statement": "Quantum sensors collect data at the atomic level to sense changes in motion, and within electric and magnetic fields.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Quantum Sensing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-448"
+        },
+        {
+          "year": 2025,
+          "statement": "Quantum sensing leverages the unique properties of quantum systems, such as entanglement, quantum interference, and quantum state squeezing, to achieve highly precise measurements.",
+          "verdict": null,
+          "about": {
+            "title": "Quantum Sensing",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-481"
+        }
+      ]
+    },
     "tech:vehicle-to-grid-v2g-integration-ec2f6c99-8b7b-4aac-9957-93a036524993": {
       "level": 7,
       "explainer": "vehicle-to-grid",
@@ -8831,891 +10329,44 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-387"
         }
       ]
-    },
-    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
-      "level": 8,
-      "explainer": "robotic-electronic-skins-e-skins",
-      "explainer_text": {
-        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
-        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
-      },
-      "description": [
-        "Robotic electronic skins (e-skins) are flexible sensor arrays that grant robots continuous touch sensitivity across their entire structure, moving beyond the localized feedback of traditional sensors. These systems embed dense networks of stretchable sensors, capable of detecting pressure, temperature, and proximity, providing a comprehensive tactile awareness analogous to human skin. Data from these sensors are processed in real-time to map contact information, enabling robots to perceive their physical environment with unprecedented detail.",
-        "The manufacturing sector's drive for flexible production and safe human-robot collaboration is a key driver for e-skins. By providing robots with whole-body touch, e-skins can detect unintended contact and react to prevent harm, reducing the need for extensive safety caging. This enhanced safety is crucial for collaborative robots in assembly and for handling delicate objects that require precise grip control. Furthermore, e-skins facilitate more intuitive human-robot interaction, allowing for physical guidance and touch-based commands.",
-        "Early commercial applications are seen in electronics and automotive assembly, focusing on high-risk contact areas. While research prototypes demonstrate full-body coverage, current products are more limited. Ongoing development aims to reduce costs, improve durability, and enhance self-healing capabilities for industrial environments. As manufacturing shifts towards smaller batches and frequent changeovers, the need for adaptable robots with advanced sensory awareness is growing, positioning e-skins as a key enabler."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1989",
-          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19890016073",
-            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-06",
-          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
-            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-10",
-          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
-            "title": "New Collaborative Robot APAS assistant from BOSCH"
-          }
-        }
-      ]
-    },
-    "tech:airport-robotics-turnaround-automation-d88dc07d-34cc-4aac-b07b-1b28c413fa33": {
-      "level": 6,
-      "explainer": "airport-robotics-turnaround-automation",
-      "explainer_text": {
-        "headline": "Robots can inspect, clean and load one aircraft at the same time.",
-        "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
-      },
-      "description": [
-        "Airport turnaround operations, the critical process of servicing an aircraft between flights, are traditionally labor-intensive and time-sensitive. Manual tasks like baggage loading, cabin cleaning, and aircraft inspection are prone to delays and safety risks. Robotics and automation, including autonomous mobile robots, robotic arms, and inspection drones, are being introduced to enhance efficiency and safety. These systems utilize computer vision and machine learning to perform tasks with greater consistency and speed.",
-        "The economic pressure to minimize aircraft ground time is a key driver for automation. Faster turnarounds directly impact airline profitability by reducing lost revenue and cascading delays. Robotics enable parallel task execution, such as simultaneous cabin cleaning and cargo loading, compressing turnaround windows. Automation also addresses labor shortages in ground handling by taking over strenuous tasks, allowing human staff to focus on supervision and complex problem-solving, thereby improving safety and job satisfaction.",
-        "Early deployments are evident in major airports with autonomous cleaning machines and semi-automated baggage systems. Pilots of robotic tugs for precise aircraft positioning and experiments with automated cargo handling are underway. The trend points towards integrated ground support systems that communicate autonomously, optimizing operations and increasing gate utilization. This shift represents a move towards data-driven, unified airport management, essential for handling growing passenger volumes."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1985-03-29",
-          "event": "Sumitomo Heavy Industries filed the priority application for an aircraft washing apparatus with motorised washing carriages that follow the aircraft contour and operate fully automatically under computer control (US4668301, published 1987).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4668301A/en",
-            "title": "US4668301A - Method of and apparatus for washing aircraft"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1994-03",
-          "event": "Siegel (Carnegie Mellon) reported the ANDI mobile robot, designed and built to deploy eddy-current probes for aircraft inspection, and its performance testing.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19940026067",
-            "title": "Automation for nondestructive inspection of aircraft"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1994-06",
-          "event": "Carnegie Mellon built the ANDI prototype for aircraft skin inspection (surface-walking robot with eddy-current sensor and controlling PC) and tested it in the lab on a simulated aircraft panel.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://rosap.ntl.bts.gov/view/dot/93481",
-            "title": "Development of an Automated Nondestructive Inspection (ANDI) System for Commercial Aircraft: Phase I"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2004",
-          "event": "Grenzebach Onero installed a robotic baggage loading system at Zurich Airport for a 12-month field trial; the test showed better load efficiency, less bag damage and fewer misloads.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.airport-technology.com/projects/zurich/",
-            "title": "Zurich International Airport (ZRH/LSZH) - Airport Technology"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011-03",
-          "event": "IAI, TLD, Airbus and Lufthansa LEOS ran final TaxiBot prototype test runs at Frankfurt, towing a Boeing 747 at nearly 30 km/h.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.aviationpros.com/home/news/10371498/taxibot-completes-test-runs-in-frankfurt",
-            "title": "TaxiBot completes test runs in Frankfurt"
-          }
-        }
-      ]
-    },
-    "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
-      "level": 8,
-      "explainer": "active-industrial-exoskeletons",
-      "explainer_text": {
-        "headline": "Motors at the joint take on part of a lift that the worker's body used to carry alone.",
-        "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
-      },
-      "description": [
-        "Motorized wearable robots that amplify worker strength and reduce physical strain in factories. They represent a significant advancement in worker safety and productivity, addressing one of manufacturing's most persistent challenges: work-related musculoskeletal disorders. These powered wearable robotic systems differ fundamentally from their passive counterparts by incorporating motors, actuators, and sophisticated sensor arrays that actively assist workers during physically demanding tasks.",
-        "The industrial sector faces mounting pressure to address workplace injuries while maintaining the flexibility that human workers provide in complex assembly and logistics operations. Manufacturing environments often involve tasks that are too varied, delicate, or spatially constrained for full robotic automation, yet too physically demanding for workers to perform safely over extended periods. Active exoskeletons directly address this gap by enabling workers to maintain their irreplaceable problem-solving abilities and fine motor control while receiving robotic assistance for the most physically taxing aspects of their work.",
-        "Early commercial deployments have emerged in automotive assembly plants, aerospace manufacturing facilities, and logistics centers, where workers perform repetitive heavy lifting or sustained overhead operations. These initial implementations have focused on specific high-risk tasks rather than full-shift wear, as current battery technology and device weight still present practical limitations for extended use. As the technology matures alongside advances in lightweight materials, artificial intelligence for motion prediction, and compact power systems, active industrial exoskeletons are likely to become standard equipment in physically demanding work environments."
-      ],
-      "history": [
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "GE Hardiman arm test: the powered single arm lifted its specified 750 lb load, though the full exoskeleton never ran with a person inside.",
-          "confidence": "low",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Hardiman",
-            "title": "Hardiman"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1989",
-          "event": "Kazerooni's Berkeley lab reports a prototype 'extender', a human-worn robot that amplifies strength, with experimental results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19900019738",
-            "title": "NASA Conference on Space Telerobotics, 1989 (Kazerooni et al.)"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2010-01-28",
-          "event": "Activelink (Panasonic spin-off) shows a full Power Loader suit that lets a wearer carry up to 100 kg, with a promo video, and begins taking orders. It targets construction.",
-          "confidence": "low",
-          "source": {
-            "url": "https://techcrunch.com/2010/01/28/power-loader-panasonic-venture-accepts-orders-for-mecha-robot-suits-video/",
-            "title": "Power Loader: Panasonic venture accepts orders for mecha robot suits"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2014-08",
-          "event": "Daewoo Shipbuilding & Marine Engineering shipyard workers test a 28 kg battery-powered exoskeleton prototype that assists lifts of up to 30 kg.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/korean-shipbuilder-testing-industrial-exoskeletons-for-future-cybernetic-workforce",
-            "title": "Korean shipbuilder testing industrial exoskeletons for future cybernetic workforce"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-09-30",
-          "event": "Cyberdyne launches HAL for Task Support (Back Load Reduction Type, 2.9 kg, worn on the back) as a product. Obayashi is the first user, under rental, and construction, distribution and manufacturing firms order it. CE marking follows on 2015-02-16.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://cyberdyne.jp/en/?p=22600",
-            "title": "CYBERDYNE Inc. launched HAL for Task Support to enter fields of heavy work assistance devices"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2023,
-          "statement": "Exoskeletons can enhance worker performance in industrial settings, giving people capabilities beyond their own natural strength or endurance.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-397"
-        },
-        {
-          "year": 2024,
-          "statement": "Exoskeletons can not only enhance worker performance in industrial settings but also impact athletic performance.",
-          "verdict": null,
-          "about": {
-            "title": "Superhuman Abilities",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
-        }
-      ]
-    },
-    "tech:autonomous-vehicle-b92ae431-6af3-4884-b6bd-e1725837ad50": {
-      "level": 9,
-      "explainer": "autonomous-vehicle",
-      "explainer_text": {
-        "headline": "Sensor data is fused into one model of the road, and software plans the driving from it.",
-        "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
-      },
-      "description": [
-        "Autonomous vehicles utilize a suite of sensors (radar, LiDAR, cameras) and sophisticated AI software to navigate without human intervention. Sensor data is fused to create an environmental model, enabling machine learning algorithms to detect objects, predict their behavior, and plan driving maneuvers. Different manufacturers employ varied strategies, with some focusing on vision-based systems and others on multi-sensor approaches combined with detailed mapping for geofenced operations.",
-        "The technology aims to enhance safety by reducing human error and unlock new mobility services like robotaxis and autonomous delivery. Current deployments are primarily in controlled or geofenced areas, such as commercial robotaxi services in specific urban locations and pilot programs for long-haul trucking and operations in confined industrial sites. Regulatory frameworks are gradually adapting to permit testing and limited commercial use, addressing safety and liability concerns.",
-        "Despite progress, widespread adoption faces obstacles. Handling unpredictable edge cases, adverse weather conditions, and complex interactions with other road users remains challenging. Public trust, the cost of sensor and computing hardware, map maintenance, and clear insurance policies are also significant considerations. Broader implementation is expected to occur first in constrained environments before expanding to general passenger transport."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1968",
-          "event": "John McCarthy at Stanford AI Project wrote an essay on computer-controlled cars that drive from the same television-camera input a human driver uses.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www-formal.stanford.edu/jmc/progress/cars/cars.html",
-            "title": "Computer Controlled Cars"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1977",
-          "event": "Tsukuba Mechanical Engineering Laboratory built a car that drove without road wires, using TV cameras, at up to 30 km/h on a test track.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/History_of_self-driving_cars",
-            "title": "History of self-driving cars"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1979",
-          "event": "Moravec's Stanford Cart worked as a complete lab system: a sliding TV camera for stereo views, a radio link to a mainframe computer, and 3D obstacle mapping. It crossed a chair-filled room on its own in about five hours.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://frc.ri.cmu.edu/~hpm/project.archive/robot.papers/2002/Commercial/1979.MRL.html",
-            "title": "Stanford Cart in 1979"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "1987",
-          "event": "Dickmanns' camera-guided VaMoRs van drove itself on roads at up to 96 km/h (first self-drive in 1986 on Bavarian streets with no other traffic).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Ernst_Dickmanns",
-            "title": "Ernst Dickmanns"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1994-10",
-          "event": "Prometheus vehicles VaMP and VITA-2 drove more than 1,000 km on Autoroute 1 near Paris Charles-de-Gaulle in heavy traffic at up to 130 km/h, with guests on board.",
-          "confidence": "high",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Ernst_Dickmanns",
-            "title": "Ernst Dickmanns"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2005",
-          "event": "Komatsu began an autonomous haulage system (AHS) trial at Codelco's copper mine in Chile.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.komatsu.com/en/newsroom/2018/2018-01-29-komatsu-celebrates-10th-anniversary-of-autonomous-haulage-system",
-            "title": "Komatsu celebrates 10th anniversary of Autonomous Haulage System"
-          }
-        },
-        {
-          "level": 9,
-          "reached_on": "2025-10",
-          "event": "Several suppliers run routine driverless service. Baidu Apollo Go reached about 250,000 rides a week by 31 October 2025. Waymo reported about 500,000 paid rides a week in 2026.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.vcpost.com/articles/129928/20251103/baidu-matches-waymo-250000-weekly-robotaxi-rides-china-us-tech-rivalry-heats.htm",
-            "title": "Baidu Matches Waymo With 250,000 Weekly Robotaxi Rides as China-US Tech Rivalry Heats Up"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2010,
-          "statement": "Autonomous Vehicles: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2010-007"
-        },
-        {
-          "year": 2011,
-          "statement": "Self-driving vehicles becomes mainstream around 2025",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2011-069"
-        },
-        {
-          "year": 2012,
-          "statement": "Self-driving vehicles becomes mainstream around 2019",
-          "verdict": "miss",
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-technology-2012-050"
-        },
-        {
-          "year": 2012,
-          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2012-007"
-        },
-        {
-          "year": 2013,
-          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2013-012"
-        },
-        {
-          "year": 2014,
-          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2014-020"
-        },
-        {
-          "year": 2015,
-          "statement": "Autonomous Vehicles: phase not stated, plateau in 5-10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2015-023"
-        },
-        {
-          "year": 2016,
-          "statement": "Autonomous Vehicles: peak, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2016-028"
-        },
-        {
-          "year": 2017,
-          "statement": "Autonomous Vehicles: phase not stated, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2017-023"
-        },
-        {
-          "year": 2018,
-          "statement": "Self-Driving Vehicle reaches widespread global use around 2033",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/envisioning-2071-2018-125"
-        },
-        {
-          "year": 2026,
-          "statement": "Robotaxis Could Generate ~$34 Trillion In Enterprise Value By 2030",
-          "verdict": null,
-          "about": {
-            "title": "Autonomous Vehicles",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ark-big-ideas-2026-019"
-        }
-      ]
-    },
-    "tech:evtol-aircraft-f421f293-847f-48fa-9718-be0ce9f78189": {
-      "level": 7,
-      "explainer": "evtol-aircraft",
-      "explainer_text": {
-        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
-        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
-      },
-      "description": [
-        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
-        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
-        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2008-07",
-          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20080021214",
-            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-09-13",
-          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20110011311",
-            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2011-06",
-          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
-            "title": "AgustaWestland Unveils Revolutionary Project Zero"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011-10",
-          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
-            "title": "Manned first flight writes aviation history"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-07-14",
-          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
-          "confidence": "low",
-          "source": {
-            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
-            "title": "EHang Holds AAV Sightseeing Flight Trial"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Flying Taxis",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
-        },
-        {
-          "year": 2020,
-          "statement": "The first flying taxi stations are opening in 2020.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
-        },
-        {
-          "year": 2021,
-          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
-        },
-        {
-          "year": 2022,
-          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
-        },
-        {
-          "year": 2023,
-          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
-        },
-        {
-          "year": 2024,
-          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
-        },
-        {
-          "year": 2025,
-          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
-        }
-      ]
-    },
-    "tech:evtol-aircraft-flying-cars-6bb9110e-321e-4c90-85cc-d9bad677a284": {
-      "level": 7,
-      "explainer": "evtol-aircraft",
-      "explainer_text": {
-        "headline": "Electric power is shared among several small motors, each driving a rotor or propeller.",
-        "caption": "Together they lift the aircraft straight up and set it down again, though widespread commercial service has yet to begin."
-      },
-      "description": [
-        "eVTOL aircraft use distributed electric propulsion, with multiple small electric motors driving rotors or propellers.",
-        "As of November 2026, several manufacturers have conducted demonstration flights and announced plans for commercial operations. SkyDrive demonstrated its SD-05 aircraft at the 2025 Osaka World Expo. In February 2025, Japan's Civil Aviation Bureau had issued a type certification basis for the SD-05. SkyDrive targets commercial launch in 2028 while it pursues type certification, so commercial deployment had not begun as of July 2026. In March 2026, SkyDrive expanded to the US market with showroom partnerships in Florida and South Carolina.",
-        "Aviation authorities worldwide are developing eVTOL-specific certification standards, and approval remains a precondition for success."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "2008-07",
-          "event": "NASA Glenn researchers presented distributed electric propulsion for powered-lift aircraft at the 2008 International Powered Lift Conference: many electric motors drive distributed fans in place of many small engines.",
-          "confidence": "low",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20080021214",
-            "title": "Distributed Turboelectric Propulsion for Hybrid Wing Body Aircraft"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "2010-09-13",
-          "event": "NASA Langley's Mark Moore published the Puffin electric tailsitter VTOL design study, arguing that distributed electric motors enable new VTOL missions (paper at AIAA ATIO conference).",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/20110011311",
-            "title": "NASA Puffin Electric Tailsitter VTOL Concept"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2011-06",
-          "event": "AgustaWestland's Project Zero, a full-scale all-electric unmanned tiltrotor demonstrator with battery-powered electric rotor motors, made its first tethered flight at Cascina Costa, Italy.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.leonardo.com/en/press-release-detail/-/detail/agustawestland-unveils-revolutionary-project-zero-",
-            "title": "AgustaWestland Unveils Revolutionary Project Zero"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2011-10",
-          "event": "e-volo's three inventors flew the VC1, a 16-rotor electric multicopter, in the first manned flight of an electric multicopter at Karlsruhe (90 s, pilot Thomas Senkel).",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.volocopter.com/newsroom/manned-first-flight-writes-aviation-history/",
-            "title": "Manned first flight writes aviation history"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2020-07-14",
-          "event": "EHang flew its two-seat EH216 pilotless eVTOL on public sightseeing trial flights with passengers over Yantai, part of its world flight tour.",
-          "confidence": "low",
-          "source": {
-            "url": "https://avweb.com/aviation-news/ehang-holds-aav-sightseeing-flight-trial/",
-            "title": "EHang Holds AAV Sightseeing Flight Trial"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2019,
-          "statement": "Flying Taxis",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2019-123"
-        },
-        {
-          "year": 2020,
-          "statement": "The first flying taxi stations are opening in 2020.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-191"
-        },
-        {
-          "year": 2021,
-          "statement": "Compact, unmanned electric aircraft have moved beyond the concept stage, and now a flurry of prototype tests at companies worldwide could open the door for autonomous air travel services to take individuals and small groups short distances.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-375"
-        },
-        {
-          "year": 2022,
-          "statement": "While vertical take-off and landing (eVTOL) aircraft may only result in the transportation of small groups of individuals over short distances, the positive impacts on traffic congestion, civic design, and city planning are paramount.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-368"
-        },
-        {
-          "year": 2023,
-          "statement": "Electric and eVTOL aircraft are the embodiment of the flying car, invoking “The Jetsons” and capturing the public imagination.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2023-409"
-        },
-        {
-          "year": 2024,
-          "statement": "The realm of urban air mobility is buzzing with the promise of electric vertical takeoff and landing (eVTOL) aircrafts, often referred to as “flying taxis” or “air taxis.”",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-425"
-        },
-        {
-          "year": 2025,
-          "statement": "Electric vertical takeoff and landing aircraft—commonly known as flying taxis—are on the verge of commercialization, driven by advancements in technology, investment, and regulatory progress.",
-          "verdict": null,
-          "about": {
-            "title": "Flying Taxis",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2025-415"
-        }
-      ]
-    },
-    "tech:humanoid-industrial-robots-6385002f-1110-4a9b-bc9b-e5d9865a8493": {
-      "level": 6,
-      "explainer": "humanoid-robots",
-      "explainer_text": {
-        "headline": "A two-legged body lets a robot use the stairs and doorways built for people.",
-        "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
-      },
-      "description": [
-        "Humanoid robots are bipedal robots designed to operate in human environments. They combine physical capabilities with generative AI, which lets them understand tasks, adapt, and perform manipulation and locomotion. Generative AI also lets them understand natural language instructions and plan actions. The humanoid form factor lets them use human infrastructure such as stairs, doorways and tools.",
-        "In industry, humanoid robots are used for manufacturing, logistics, inspection and maintenance tasks. They promise to address labor shortages and do dangerous or repetitive work.",
-        "China's humanoid robot industry went from research curiosity to mass production in under three years. Chinese firms accounted for 90% of global humanoid shipments in 2025, while US companies shipped roughly 150. Agibot, UBTech and Fourier Intelligence are scaling factory deployments. Automakers including BYD are testing humanoids for loading parts, quality inspection and warehouse logistics. Unitree listed on Shanghai's STAR Market (688836) on 2026-08-19 at 150.80 yuan per share, raising about 6.1 billion yuan. The market is consolidating around a handful of serious players."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1968-01",
-          "event": "Vukobratović and Juričić presented the zero moment point principle for dynamic balance in biped gait to the legged-locomotion community at a congress in Moscow.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://en.wikipedia.org/wiki/Zero_Moment_Point",
-            "title": "Zero moment point"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1969",
-          "event": "Waseda's WAP-1 realized planar biped locomotion with rubber artificial muscles under teaching-playback control, a lab experiment showing the key function of biped walking.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.humanoid.waseda.ac.jp/booklet/kato_4.html",
-            "title": "Waseda humanoid booklet: Kato (WAP-1, WAP-3, WL-5)"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "1993",
-          "event": "Honda built P1, its first full humanoid robot model, a tethered lab prototype that used an external power source and computer.",
-          "confidence": "low",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "1996-12",
-          "event": "Honda announced P2, a self-contained bipedal humanoid that walked untethered, climbed stairs and pushed carts.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://global.honda/en/ASIMO/history/",
-            "title": "History of Robotics Development"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2024,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2024-002"
-        },
-        {
-          "year": 2025,
-          "statement": "Humanoid Working Robots: innovation trigger, plateau in >10 years",
-          "verdict": null,
-          "about": {
-            "title": "Humanoid Working Robots",
-            "relation": "same"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/gartner-hype-cycle-2025-019"
-        }
-      ]
-    },
-    "tech:airline-disruption-recovery-ai-f1120945-24c8-4763-9372-ca7904de65cd": {
-      "level": 8,
-      "explainer": "airline-disruption-recovery-ai",
-      "explainer_text": {
-        "headline": "AI tests many recovery plans at once, within limits such as crew duty times and airport availability.",
-        "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
-      },
-      "description": [
-        "Airline disruption recovery AI addresses the complex challenge of managing irregular operations (IRROPS) in commercial aviation. When flights are disrupted by weather, mechanical issues, or other factors, AI systems use advanced optimization and machine learning to coordinate aircraft repositioning, crew reassignments, and passenger rebookings. These systems navigate regulatory constraints like crew duty times and airport availability, processing vast operational data to generate recovery scenarios rapidly.",
-        "The aviation industry incurs significant financial losses annually due to IRROPS. Traditional manual recovery processes are often suboptimal due to time pressure and cognitive load. AI optimization engines evaluate numerous recovery paths simultaneously, minimizing total disruption by considering factors such as positioning costs, crew legality, and passenger itinerary value. Early deployments show AI-assisted recovery can reduce disruption duration by identifying feasible solutions in seconds.",
-        "Major carriers are integrating AI-powered IRROPS tools as decision-support systems, combining algorithmic speed with human oversight. These systems are increasingly incorporating predictive capabilities to anticipate disruptions proactively. As airline networks grow, efficient disruption recovery becomes a competitive differentiator, aligning with industry trends toward data-driven operations."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1984-02",
-          "event": "Teodorović and Guberinić published an optimal dispatching strategy for an airline network after a schedule perturbation. It formulates aircraft-only disruption recovery.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ideas.repec.org/a/eee/ejores/v15y1984i2p178-182.html",
-            "title": "Optimal dispatching strategy on an airline network after a schedule perturbation"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1990-08",
-          "event": "Teodorović and Stojković published a heuristic that rebuilds the daily airline schedule when aircraft leave service. It minimizes cancelled flights, then total passenger delay. The authors tested it on numerical examples.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://iaorifors.com/paper/3652",
-            "title": "Model for operational daily airline scheduling"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "1992-08",
-          "event": "United Airlines put its System Operations Advisor into live use in its operations control center in August 1992. It supports flight delay and cancellation decisions and aircraft swaps using network models. It saved over 27,000 delay minutes from October 1993 to March 1994.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ideas.repec.org/a/inm/orinte/v26y1996i2p50-58.html",
-            "title": "System Operations Advisor: A Real-Time Decision Support System for Managing Airline Operations at United Airlines"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2001-06",
-          "event": "Continental Airlines used CrewSolver, an optimization crew-recovery system that CALEB Technologies built, in live operations. It handled the June 2001 Houston flood and later the 11 September 2001 attacks. CALEB's patent was filed in July 1999 (US6408276).",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.eurekalert.org/news-releases/485209",
-            "title": "Continental Airlines wins INFORMS Edelman Award (news release, 2002-05-23)"
-          }
-        }
-      ]
-    },
-    "tech:quantum-navigation-4afc5abd-9062-4117-9924-1bb7002ffd00": {
-      "level": 7,
-      "explainer": "quantum-compass",
-      "explainer_text": {
-        "headline": "A quantum compass reads movement from changes in atoms, so it needs no satellite signal.",
-        "caption": "It can work underground or underwater, but size, cost and the need for vacuum and extreme cold still limit its use."
-      },
-      "description": [
-        "The quantum compass is also called a quantum gyroscope or quantum inertial navigation system. It uses quantum sensors, typically based on ultra-cold atoms or atomic interferometry, to measure position, orientation and motion. The sensors exploit atomic properties to detect changes in magnetic fields, gravitational fields or rotation. The device measures minute changes in atomic states caused by movement to determine orientation and position. Quantum sensors can measure these quantities with precision far exceeding classical sensors. Quantum navigation works without relying on external signals like GPS.",
-        "GPS is vulnerable to jamming, unavailable indoors and underground, and depends on satellite infrastructure. In cities, urban canyons, underground environments and interference degrade satellite positioning. A quantum compass is valuable in deep urban centres, tunnels and underwater. It could enable navigation for autonomous vehicles, submarines and aircraft.",
-        "As of 2026, research institutions and companies are developing quantum navigation sensors, and systems are being demonstrated in laboratory and limited field tests. Size, cost and environmental sensitivity remain challenges, including vacuum and ultra-cold needs and integration complexity. Quantum compasses could become practical alternatives or supplements to GPS as sensors become compact."
-      ],
-      "history": [
-        {
-          "level": 1,
-          "reached_on": "1979-04-23",
-          "event": "Werner, Staudenmann and Colella observed the effect of Earth's rotation on the quantum-mechanical phase of the neutron in a neutron interferometer.",
-          "confidence": "high",
-          "source": {
-            "url": "https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.42.1103",
-            "title": "Effect of Earth's Rotation on the Quantum Mechanical Phase of the Neutron"
-          }
-        },
-        {
-          "level": 2,
-          "reached_on": "1989-08",
-          "event": "John Clauser proposed ultra-sensitive inertial sensors (gyroscopes, accelerometers) based on low-velocity neutral-atom matter-wave interferometry.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19900010661",
-            "title": "Ultra-sensitive inertial sensors via neutral-atom interferometry"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1991-07-08",
-          "event": "Riehle et al. measured Sagnac rotation shifts in a calcium atomic-beam Ramsey interferometer, the first atom-interferometer rotation sensing experiment.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.osti.gov/biblio/5467850-optical-ramsey-spectroscopy-rotating-frame-sagnac-effect-matter-wave-interferometer",
-            "title": "Optical Ramsey spectroscopy in a rotating frame: Sagnac effect in a matter-wave interferometer"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2018-11-09",
-          "event": "Imperial College London and M Squared announced the UK's first transportable, standalone quantum accelerometer for navigation.",
-          "confidence": "low",
-          "source": {
-            "url": "https://www.imperial.ac.uk/news/188973/quantum-compass-could-allow-navigation-without/",
-            "title": "Quantum 'compass' could allow navigation without relying on satellites"
-          }
-        },
-        {
-          "level": 5,
-          "reached_on": "2023-05-26",
-          "event": "Imperial College London sailed a prototype ultracold-atom quantum accelerometer in a Qinetiq NavyPOD aboard the Royal Navy research ship XV Patrick Blackett.",
-          "confidence": "high",
-          "source": {
-            "url": "https://www.imperial.ac.uk/news/245114/quantum-sensor-future-navigation-system-tested/",
-            "title": "Quantum sensor for a future navigation system tested aboard Royal Navy ship"
-          }
-        },
-        {
-          "level": 6,
-          "reached_on": "2024-05",
-          "event": "Infleqtion flew a Bose-Einstein-condensate quantum navigation rig aboard a BAe 146 test aircraft, a proof-of-principle GPS-free flight.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://spectrum.ieee.org/amp/accelerometer-quantum-bose-einstein-2668431019",
-            "title": "Quantum accelerometer flight trial (IEEE Spectrum)"
-          }
-        },
-        {
-          "level": 7,
-          "reached_on": "2025-07-16",
-          "event": "Q-CTRL ran its quantum dual gravimeter for GPS-denied navigation aboard the Royal Australian Navy vessel MV Sycamore; it ran without human intervention for over 144 hours.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://www.defenceconnect.com.au/joint-capabilities/16441-q-ctrl-delivers-breakthrough-quantum-navigation-trial-with-royal-australian-navy",
-            "title": "Q-CTRL delivers breakthrough quantum navigation trial with Royal Australian Navy"
-          }
-        }
-      ]
     }
-  }
+  },
+  "compare_family": "Airports",
+  "compare_peers": [
+    {
+      "slug": "germany-frankfurt",
+      "name": "Frankfurt Airport (Fraport AG)",
+      "country": "Germany",
+      "href": "/compare/netherlands-schiphol/germany-frankfurt",
+      "brief_href": "/compare/netherlands-schiphol/germany-frankfurt/brief"
+    },
+    {
+      "slug": "france-paris-cdg",
+      "name": "Paris-Charles de Gaulle Airport (Groupe ADP)",
+      "country": "France",
+      "href": "/compare/netherlands-schiphol/france-paris-cdg",
+      "brief_href": "/compare/netherlands-schiphol/france-paris-cdg/brief"
+    },
+    {
+      "slug": "singapore-changi",
+      "name": "Changi Airport Group",
+      "country": "Singapore",
+      "href": "/compare/netherlands-schiphol/singapore-changi",
+      "brief_href": "/compare/netherlands-schiphol/singapore-changi/brief"
+    },
+    {
+      "slug": "uae-dubai-airports",
+      "name": "Dubai Airports",
+      "country": "United Arab Emirates",
+      "href": "/compare/netherlands-schiphol/uae-dubai-airports",
+      "brief_href": "/compare/netherlands-schiphol/uae-dubai-airports/brief"
+    },
+    {
+      "slug": "us-atlanta-atl",
+      "name": "Hartsfield-Jackson Atlanta International Airport (ATL)",
+      "country": "United States",
+      "href": "/compare/netherlands-schiphol/us-atlanta-atl",
+      "brief_href": "/compare/netherlands-schiphol/us-atlanta-atl/brief"
+    }
+  ]
 }
