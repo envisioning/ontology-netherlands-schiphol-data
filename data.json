@@ -7500,6 +7500,8 @@
         "caption": "Staff can get feasible options for aircraft, crew and passengers in seconds, and people still oversee the decision."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 63% of global airlines surveyed.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "The recovery system takes in the state of flights, aircraft, crews and passengers after a disruption. Optimization algorithms and machine learning compare many possible plans, such as swapping aircraft or canceling one flight to protect others. Each plan must respect crew duty limits, maintenance windows and gate availability, and controllers approve one from a ranked list.",
         "Its job is to limit the knock-on effects of a disruption on the whole network. Manual recovery depends on experienced controllers working under time pressure, while the software can weigh far more options in the same window."
       ],
@@ -7554,6 +7556,8 @@
         "caption": "Cranes and driverless vehicles can work continuously, which cuts the time ships spend at berth."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 4.8% of full container terminal facilities worldwide.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "A terminal operating system plans and directs each container move from the ship to a chosen slot in the stack. Automated cranes lift the boxes, and driverless vehicles carry them between quay and yard. Sensors, computer vision and machine learning help place containers, adjust the work and predict when equipment needs maintenance.",
         "Automated terminals are for moving more containers and cutting the time ships spend at berth. Unlike manual operations, the machines can work continuously without shift changes, and the software can assign berths ahead of a ship's arrival."
       ],
@@ -7640,6 +7644,8 @@
         "caption": "Stock can be checked near-continuously instead of in periodic batches, and misplaced items can be spotted."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Rules, Barriers, Fiction, Dependencies.",
         "Each drone carries cameras, a radio tag reader and navigation sensors. A method called SLAM builds a map of the warehouse while tracking the drone's position on it. The drone flies along high shelving, reads what is stored there and passes the data to the warehouse management system.",
         "These drones are for cycle counting, the routine checking of stock against records. They allow near-continuous verification instead of periodic manual batches, and can also spot misplaced items or safety hazards."
       ],
@@ -7766,6 +7772,8 @@
         "caption": "City teams can analyse the readings right away and detect problems early."
       },
       "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Dependencies.",
         "The drone flies over streets and structures with cameras, thermal sensors and air quality instruments. Its communication system sends the images and readings to urban management systems. City teams or software analyze them to spot problems such as traffic disruption or structural damage.",
         "Cities use it to inspect bridges and other structures, follow traffic flow and see what is happening during emergencies. Unlike fixed sensors, the drone can be redeployed to wherever a closer look is needed."
       ],
@@ -7842,6 +7850,8 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Cameras and radar, often joined by laser-based LiDAR, observe the road around the vehicle. Onboard computers combine these signals into one model of the surroundings. Machine learning software detects objects in that model and predicts how they move. Planning software then chooses a path and controls the vehicle along it.",
         "Such vehicles are meant to carry passengers or goods with no person at the wheel, as in robotaxis, delivery pods and freight trucks. The limit lies in perception and judgment: bad weather can hamper the sensors, and rare road situations can confuse the software."
       ],
@@ -8038,6 +8048,8 @@
         "caption": "Auditors can trace each tonne from issuance to retirement."
       },
       "description": [
+        "A prototype works in real conditions, and use is still limited to pilots: 3 approved dMRV pilot projects.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A verification layer gathers data from business software, field sensors, drone images and satellite feeds. Each measurement is logged with a cryptographic signature, and AI checks look for anomalies and double counting. Smart contracts or tamper-proof registries then record who held each credit or certificate.",
         "Auditors use the record to trace each tonne of carbon from issuance to retirement. The system serves carbon projects, corporate emissions claims and national greenhouse gas inventories, and replaces much of the manual work of compiling evidence."
       ],
@@ -8114,6 +8126,9 @@
         "caption": "Defense and government teams can detect an influence operation early, before its narrative becomes entrenched, and plan counter-messaging."
       },
       "description": [
+        "It works in realistic test conditions.",
+        "Too early: Cost, Rules.",
+        "No record yet: Adoption, Fiction, Dependencies.",
         "The software collects posts and articles from social networks, messaging apps, news outlets and forums. Network analysis finds accounts that post in step, and language processing traces how a narrative spreads. Machine learning models flag activity that looks inauthentic, which separates orchestrated campaigns from ordinary public discussion.",
         "Defense and government teams use these tools to spot an influence operation before its narrative takes hold, then plan counter-messaging. One approach, called prebunking, shows people a weakened form of a manipulation technique in advance so that they recognize it later."
       ],
@@ -8178,6 +8193,8 @@
         "caption": "Cities piloting these systems report shorter dwell times and less illegal parking."
       },
       "description": [
+        "It works in real use, but use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Cameras, sensors and vehicle location data show which stretches of curb are occupied. Computer vision detects and classifies vehicles, while machine learning predicts demand. The platform then sets the use or price of each space, takes reservations through mobile apps and alerts enforcement officers to violations.",
         "The aim is to reduce double parking, blocked bike lanes and other conflicts at the roadside. Painted zones and fixed signs keep the same rules, whereas a digital curb can favor loading, passenger pickup or vehicle charging at different times."
       ],
@@ -8244,6 +8261,8 @@
         "caption": "New routes, buildings and emergency protocols can be tried in the model without disrupting the streets."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "The city's twin takes in data from connected sensors, traffic cameras, utilities, weather stations and digital maps. Software processes these layers continuously, so changes on the streets show up in the model. Planners use it to spot patterns, test ideas and predict what follows.",
         "City officials can try a new transport route, an emergency plan or a building project in the model before changing anything on the ground. It also gives separate departments a shared picture and supports study of long-term environmental effects."
       ],
@@ -8350,6 +8369,8 @@
         "caption": "Running these jobs in parallel can shorten the time on the ground, though parts such as automated cargo handling are still experimental."
       },
       "description": [
+        "A full prototype has been shown to work, and use is still limited to pilots.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Mobile robots and driverless tractors move bags and cargo around the aircraft, robotic arms handle loads, and drones inspect the airframe. Computer vision and machine learning let these machines recognize what is around them and carry out each task consistently.",
         "The aim is a shorter stop on the ground, with cleaning, loading and inspection running side by side. Machines also take over strenuous manual work, which leaves ground staff to supervise and to handle the exceptions."
       ],
@@ -8414,6 +8435,8 @@
         "caption": "Officials can act early on problems such as water leaks, which manual monitoring can miss."
       },
       "description": [
+        "A full prototype has been shown to work.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors and smart meters feed readings on air, water, energy, waste and noise into a shared analysis system, which can add weather data and satellite imagery. AI models look for patterns and unusual values in these streams. They predict problems and recommend actions, such as a different route for waste collection.",
         "City officials can use the results to find pollution hotspots or water leaks early, instead of relying on periodic manual checks that miss rapid changes. The readings are only as good as the sensors, which need regular calibration and maintenance."
       ],
@@ -8458,6 +8481,8 @@
         "caption": "The vehicle navigates without human intervention, though bad weather and unpredictable edge cases remain hard."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Barriers, Dependencies.",
         "Cameras and radar, often joined by laser-based LiDAR, observe the road around the vehicle. Onboard computers combine these signals into one model of the surroundings. Machine learning software detects objects in that model and predicts how they move. Planning software then chooses a path and controls the vehicle along it.",
         "Such vehicles are meant to carry passengers or goods with no person at the wheel, as in robotaxis, delivery pods and freight trucks. The limit lies in perception and judgment: bad weather can hamper the sensors, and rare road situations can confuse the software."
       ],
@@ -8654,6 +8679,8 @@
         "caption": "Travelers pass without an officer checking each one, so staff can turn to oversight and exceptions."
       },
       "description": [
+        "It is fully proven, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "A camera at the e-gate captures the traveler's face, and recognition software compares it with the photo in an electronic passport or an enrolled database. Some gates also check fingerprints or irises. The barrier stays locked until the match succeeds, then opens automatically.",
         "E-gates process travelers without an officer checking each one, so border staff can concentrate on exceptions and security oversight."
       ],
@@ -8800,6 +8827,8 @@
         "caption": "Emissions factors convert fuel, power and supplier records into a ledger with an audit-ready trail for regulatory reporting."
       },
       "description": [
+        "It works in real use, and it is the standard choice: 66.7% of global corporate market capitalization.",
+        "No record yet: Cost, Fiction, Dependencies.",
         "A carbon accounting platform collects utility bills, fuel purchases, supplier spending and meter readings from business systems. It multiplies these activity records by emissions factors, which state how much gas a unit of each activity releases. Suppliers can add their own measurements through surveys or data links. The results go into a ledger that auditors can trace back to the source records.",
         "Companies use the ledger to report emissions, plan reductions and test how an efficiency project or material swap affects their targets. A figure built from a generic factor is an estimate, so it can miss how a particular supplier actually produces."
       ],
@@ -8876,6 +8905,8 @@
         "caption": "It can then automate a response that takes the physical process into account, where a digital attack can cause physical harm."
       },
       "description": [
+        "It is fully proven, and early adopters use it: 13% of surveyed industrial organizations.",
+        "No record yet: Cost, Dependencies.",
         "The platform watches IT networks and operational technology, the systems that control physical processes, such as industrial control equipment. Machine learning models look for anomalies and attack patterns, and link events on one side with events on the other. The platform then coordinates a response across both, which it can automate.",
         "It catches attacks that pass from digital systems into machinery, and it weighs physical consequences that ordinary IT security does not. The built-in constraint is that a response acts on a running process, so the wrong action can itself compromise safety."
       ],
@@ -8972,6 +9003,8 @@
         "caption": "Authorities can anticipate a bottleneck and test a fix virtually, before they change anything in the real world."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors, cameras, connected vehicles, mobile devices and transit systems feed the twin with readings on traffic and movement. Data fusion combines these streams into one continuously updated model of the network. Predictive algorithms and machine learning then forecast traffic patterns, find likely bottlenecks and model how an incident spreads from one road to others.",
         "Transport authorities use the model to try a new signal timing or road layout virtually and to plan responses to major events. Unlike traffic management that reacts after congestion forms, it lets operators act on a predicted problem."
       ],
@@ -9058,6 +9091,8 @@
         "caption": "The hydrogen carries no fossil carbon, and ports can ship it as liquid hydrogen or ammonia."
       },
       "description": [
+        "A prototype works in real conditions, and commercial use is at an early stage.",
+        "No record yet: Fiction.",
         "An electrolyzer holds two electrodes, an anode and a cathode, separated by an electrolyte that carries charged particles between them. Electricity drives the reaction, so water comes apart into hydrogen and oxygen. The electrolyte can be an alkaline liquid, a solid plastic membrane or a ceramic that works at very high temperatures.",
         "The process supplies hydrogen without using fossil fuels, and ports can ship it as liquid hydrogen or as ammonia. One limit comes from the power source: renewable electricity fluctuates, and ramping an electrolyzer up and down can degrade its materials."
       ],
@@ -9154,6 +9189,8 @@
         "caption": "The repair can be scheduled into planned downtime instead of arriving as an emergency."
       },
       "description": [
+        "It is fully proven, and it is in mainstream use.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Sensors on a machine record signals such as vibration, sound, temperature and pressure, and oil analysis can add more. Models learn from past failures, then search the incoming readings for subtle changes that signal wear. Some also identify the kind of fault and create a work order in the maintenance management system.",
         "A forecast lets crews repair equipment during planned downtime. The usual alternatives are to wait for a breakdown, or to replace parts on a fixed calendar while they still have useful life."
       ],
@@ -9248,6 +9285,7 @@
         "caption": "Generative AI can turn a plain-language command into an action plan, while wide commercial use is still developing."
       },
       "description": [
+        "A full prototype has been shown to work, and commercial use is at an early stage.",
         "Cameras and force sensors tell a humanoid robot what surrounds it and how hard it is gripping. AI models, trained on human demonstrations and in simulation, turn a task or spoken instruction into planned movements. Motors in the torso, arms and legs carry these out, while some designs move on wheels instead.",
         "Such robots are meant for repetitive or dangerous work, such as moving parts and inspection, without rebuilding the workplace around a fixed machine. For two-legged designs the limit is balance: the body must stay upright while it walks and carries loads, especially near people."
       ],
@@ -9319,6 +9357,8 @@
     "tech:sustainable-aviation-fuel-c7258bd8-c8a7-4973-9122-a90b6d498155": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction.",
         "One route to sustainable aviation fuel, called HEFA, treats waste oils and fats with hydrogen. The power-to-liquid route instead combines hydrogen made with renewable power and captured carbon dioxide to form a synthetic fuel, often called e-SAF. Either product is mixed with fossil kerosene before use.",
         "The fuel cuts lifecycle emissions, counted from raw material to flight, without new engines. The route based on waste oils and fats is limited by how much of that waste exists."
       ]
@@ -9326,6 +9366,8 @@
     "tech:electric-aircraft-taxiing-22a95e35-e3ea-44d7-8f2c-16491f933279": {
       "level": 9,
       "description": [
+        "It is fully proven.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Electric taxiing takes two main forms. In one, a tractor without a towbar carries the aircraft's nose wheel while the pilot steers from the cockpit. In the other, electric motors in the aircraft's wheels drive it, powered by the auxiliary power unit in the tail.",
         "Both replace taxiing on the main engines, which burn fuel inefficiently at low power, and they reduce emissions and noise around the gates. Wheel motors have a built-in drawback: they add weight to the aircraft."
       ]
@@ -9333,6 +9375,8 @@
     "tech:trajectory-based-air-traffic-management-ffa240b6-872d-4e03-881e-e6f2a889d297": {
       "level": 7,
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Trajectory-based operations describe each flight as a path in latitude, longitude, altitude and time. The path is set before departure and updated as conditions change. Airline, aircraft and controllers share it. Through a datalink, the flight computer sends the aircraft's own predicted route to ground systems.",
         "The aim is to let controllers plan ahead from where aircraft are predicted to be, instead of correcting late. Planning of that kind can raise airspace capacity and cut fuel burn."
       ]
@@ -9345,6 +9389,8 @@
         "caption": "Aggregated EV fleets can provide grid capacity without dedicated stationary batteries."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Adoption, Fiction.",
         "A bidirectional charger uses power electronics to convert the battery's direct current into alternating current that matches the grid. Software decides when each vehicle charges or discharges, based on grid signals, electricity prices and the owner's preferences. Many parked vehicles can be grouped to act as one large store of energy.",
         "The stored energy can cover demand peaks, steady grid frequency and voltage, and absorb surplus solar and wind power without dedicated stationary batteries. Extra charge and discharge cycles can wear the vehicle battery."
       ],
@@ -9451,6 +9497,8 @@
         "caption": "Utilities can act on problems promptly, and the same kind of system monitors electricity and gas as well as water."
       },
       "description": [
+        "It is fully proven, and it is the standard choice in the United Kingdom.",
+        "No record yet: Cost, Barriers, Fiction, Dependencies.",
         "Smart meters in buildings record consumption and send the readings over a communication network to the utility, either on request or on a schedule. The link works in both directions. Meter data software stores and analyzes the readings, finds unusual patterns and forecasts demand, and displays can show customers their own use.",
         "Unlike occasional meter readings, this detailed record helps a utility spot problems such as leaks, manage its distribution network and plan infrastructure around actual demand. Customers can also use it to decide how and when they consume."
       ],
@@ -9515,6 +9563,8 @@
         "caption": "Repairs can start before a failure, though human oversight is still typically required."
       },
       "description": [
+        "A prototype works in real conditions.",
+        "No record yet: Cost, Rules, Barriers, Adoption, Fiction, Dependencies.",
         "Sensors spread through water systems, transport networks or energy grids send a continuous stream of readings to a central platform. Machine learning models flag patterns that signal wear, damage or a coming failure. The software then alerts a crew, adjusts settings, reroutes power, isolates a leak or sends a repair robot.",
         "It is for fixing faults before they cause downtime, instead of repairing equipment after it breaks. Its limit is the unusual case, where an automated diagnosis or decision is harder to trust."
       ],
@@ -9541,92 +9591,6 @@
         }
       ]
     },
-    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
-      "level": 8,
-      "explainer": "robotic-electronic-skins-e-skins",
-      "explainer_text": {
-        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
-        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
-      },
-      "description": [
-        "An electronic skin packs many sensing elements into stretchable materials and conductive polymers that bend around curved robot parts. Capacitive, resistive or piezoelectric elements register pressure, and some skins also detect temperature or nearby objects. A processor turns these signals in real time into a map of where the robot is being touched.",
-        "The skin lets a robot notice unintended contact and react before causing harm, hold delicate objects with controlled force, and follow a worker's physical guidance. Unlike a sensor at a single point, it reports contact across a whole surface, but only where the skin covers the robot."
-      ],
-      "history": [
-        {
-          "level": 2,
-          "reached_on": "1984-04-16",
-          "event": "Paolo Dario and Danilo De Rossi file a patent on a layered composite tactile sensor that sets out the properties an artificial skin sensor for robots needs, modelled on human skin.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://patents.google.com/patent/US4555953",
-            "title": "US4555953A - Composite, multifunctional tactile sensor"
-          }
-        },
-        {
-          "level": 3,
-          "reached_on": "1989",
-          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://ntrs.nasa.gov/citations/19890016073",
-            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
-          }
-        },
-        {
-          "level": 4,
-          "reached_on": "2004-06",
-          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
-            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
-          }
-        },
-        {
-          "level": 8,
-          "reached_on": "2014-10",
-          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
-          "confidence": "medium",
-          "source": {
-            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
-            "title": "New Collaborative Robot APAS assistant from BOSCH"
-          }
-        }
-      ],
-      "forecasts": [
-        {
-          "year": 2020,
-          "statement": "Researchers are developing new prosthetic skins and limbs that restore not just movement, but touch as well.",
-          "verdict": "persisted",
-          "about": {
-            "title": "Touch-Sensitive Materials",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-291"
-        },
-        {
-          "year": 2021,
-          "statement": "Touch-Sensitive Materials",
-          "verdict": "persisted",
-          "about": {
-            "title": "Touch-Sensitive Materials",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-225"
-        },
-        {
-          "year": 2022,
-          "statement": "China’s Southeast University developed a material that can respond to pressure or stretching, through liquid metal circuits and liquid crystal elastomers.",
-          "verdict": "faded",
-          "about": {
-            "title": "Touch-Sensitive Materials",
-            "relation": "narrower"
-          },
-          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-259"
-        }
-      ]
-    },
     "tech:active-industrial-exoskeletons-9acaa741-8e4c-4999-9a00-d8787f4f6c23": {
       "level": 8,
       "explainer": "active-industrial-exoskeletons",
@@ -9635,6 +9599,8 @@
         "caption": "The worker keeps judgement and fine control with less physical strain, though battery life and weight still limit extended use."
       },
       "description": [
+        "It works in real use, but commercial use is at an early stage.",
+        "No record yet: Cost, Barriers, Dependencies.",
         "An active exoskeleton straps to the body and uses sensors to follow the wearer's movement. Its motors and actuators then push along with the joint, taking on part of a load the body would otherwise carry alone. Unlike a passive exoskeleton, it supplies powered assistance from an onboard energy source.",
         "The aim is to reduce strain and injury in heavy lifting and overhead work that is hard to automate fully, while the person keeps judgment and fine control. Its motors and power supply add weight and depend on stored energy, which limits long periods of wear."
       ],
@@ -9722,6 +9688,126 @@
           "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2024-428"
         }
       ]
+    },
+    "tech:robotic-electronic-skins-e-skins-13af7335-d578-4b7e-b416-1be76928ea8a": {
+      "level": 8,
+      "explainer": "robotic-electronic-skins-e-skins",
+      "explainer_text": {
+        "headline": "Sensors embedded in a flexible skin let a robot feel contact wherever the skin covers it.",
+        "caption": "The robot can detect unintended contact and react to prevent harm, though current products cover less than research prototypes."
+      },
+      "description": [
+        "It works in real use.",
+        "No record yet: Cost, Barriers, Adoption, Fiction, Dependencies.",
+        "An electronic skin packs many sensing elements into stretchable materials and conductive polymers that bend around curved robot parts. Capacitive, resistive or piezoelectric elements register pressure, and some skins also detect temperature or nearby objects. A processor turns these signals in real time into a map of where the robot is being touched.",
+        "The skin lets a robot notice unintended contact and react before causing harm, hold delicate objects with controlled force, and follow a worker's physical guidance. Unlike a sensor at a single point, it reports contact across a whole surface, but only where the skin covers the robot."
+      ],
+      "history": [
+        {
+          "level": 2,
+          "reached_on": "1984-04-16",
+          "event": "Paolo Dario and Danilo De Rossi file a patent on a layered composite tactile sensor that sets out the properties an artificial skin sensor for robots needs, modelled on human skin.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://patents.google.com/patent/US4555953",
+            "title": "US4555953A - Composite, multifunctional tactile sensor"
+          }
+        },
+        {
+          "level": 3,
+          "reached_on": "1989",
+          "event": "Chauhan and Dehoff (UNC Charlotte, NASA report) report a flexible RF-based dual-mode skin (proximity and tactile) for robot-arm collision avoidance, with operating principles, models and test results.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://ntrs.nasa.gov/citations/19890016073",
+            "title": "Magneto-inductive skin sensor for robot collision avoidance: A new development"
+          }
+        },
+        {
+          "level": 4,
+          "reached_on": "2004-06",
+          "event": "Someya et al. (University of Tokyo) build a flexible 16x16 pressure-sensor matrix from organic transistors and rubber pressure sensors, as artificial skin for robots, and image a pressure pattern.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC454198",
+            "title": "A large-area, flexible pressure sensor matrix with organic field-effect transistors for artificial skin applications"
+          }
+        },
+        {
+          "level": 8,
+          "reached_on": "2014-10",
+          "event": "Bosch APAS assistant, a cobot with a capacitive sensor skin that stops it before contact, is reported as the first cobot certified by the German DGUV as an assistance system for work beside people without extra shielding.",
+          "confidence": "medium",
+          "source": {
+            "url": "https://blog.robotiq.com/bid/72662/New-Collaborative-Robot-APAS-assistant-from-BOSCH",
+            "title": "New Collaborative Robot APAS assistant from BOSCH"
+          }
+        }
+      ],
+      "forecasts": [
+        {
+          "year": 2020,
+          "statement": "Researchers are developing new prosthetic skins and limbs that restore not just movement, but touch as well.",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2020-291"
+        },
+        {
+          "year": 2021,
+          "statement": "Touch-Sensitive Materials",
+          "verdict": "persisted",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2021-225"
+        },
+        {
+          "year": 2022,
+          "statement": "China’s Southeast University developed a material that can respond to pressure or stretching, through liquid metal circuits and liquid crystal elastomers.",
+          "verdict": "faded",
+          "about": {
+            "title": "Touch-Sensitive Materials",
+            "relation": "narrower"
+          },
+          "url": "https://www.envisioning.com/hindsight/claims/ftsg-tech-trends-2022-259"
+        }
+      ]
+    }
+  },
+  "compare_finding": {
+    "text": "Frankfurt, Paris CDG and Atlanta carry more people per flight than in 2011, on fewer flights.",
+    "line": "People per flight",
+    "since": 2011,
+    "share": false,
+    "maps": {
+      "netherlands-schiphol": {
+        "from": 118.264,
+        "to": 144.068
+      },
+      "germany-frankfurt": {
+        "from": 115.855,
+        "to": 137.288
+      },
+      "france-paris-cdg": {
+        "from": 120.275,
+        "to": 152.378
+      },
+      "singapore-changi": {
+        "from": 154.121,
+        "to": 187.132
+      },
+      "uae-dubai-airports": {
+        "from": 156.29,
+        "to": 209.323
+      },
+      "us-atlanta-atl": {
+        "from": 100,
+        "to": 132.006
+      }
     }
   }
 }
